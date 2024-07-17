@@ -1,5 +1,5 @@
 # AWS Architecture
-We zoom out from the previous diagram and put our VPC in a black box, not worrying about subnets and connections.
+We zoom out from the [previous diagram](https://github.com/saayam-for-all/devops/wiki/AWS-Architecture-%E2%80%90-Single-Region-VPC-Drill-Down) and put our VPC in a black box, not worrying about subnets and connections.
 In this architecture diagram, we see the flow of information of an API call between various AWS Managed services and our VPC hosting the Presentation, Application and Database layer.
 
 * DNS Resolution is done via Nettigrity.
