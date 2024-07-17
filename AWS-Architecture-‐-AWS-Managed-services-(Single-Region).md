@@ -13,3 +13,5 @@ In this architecture diagram, we see the flow of information of an API call betw
 * Both EKS containers and Aurora can access public internet via the Internet gateway. They cannot directly access internet gateway but their internet requests will be routed to a NAT gateway hosted on the Public Subnet, which will in turn forward those requests to the internet gateway.
 * Public Subnet also acts as a bastion host for a secure SSH connection to private subnets in order to troubleshoot any issues on private subnets.
 * **Hence it's important to have proper Security measures for who can access our public subnets. Set up proper Security Groups and NACLs to limit access. Incoming requests only from Saayam VPN should be allowed ideally.
+
+![AWS Diagram](https://github.com/saayam-for-all/devops/blob/narang_aws_architecture_docs/Docs/Saayam_AWS_AWSManaged.svg)
