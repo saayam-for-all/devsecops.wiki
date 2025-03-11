@@ -1,6 +1,5 @@
 Following is the proposed flow for our CI/CD using Github Actions.
-![saayam-pipelines drawio](https://github.com/user-attachments/assets/86599ffe-5b4f-43c2-a6bb-7a5bd75aa4cc)
-
+![saayam-pipelines drawio](https://github.com/user-attachments/assets/688c5a19-86ae-4fcf-87d4-4b10592f5447)
 
 
 ### Webapp Repo CI/CD Pipelines
