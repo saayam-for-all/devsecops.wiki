@@ -35,5 +35,8 @@ Note: For Private subnets to successfully connect with s3 or internet, make sure
 * TODO: More security measures to be added here.
 
 ## Higher Level Architecture Diagram
-![AWS diag](https://github.com/saayam-for-all/devops/blob/narang_aws_architecture_docs/Docs/Saayam_AWS_Self_Managed.png)
-![AWS_architecture drawio png drawio](https://github.com/user-attachments/assets/dbff9a14-92c9-40e5-be2d-18ed9ae71288)
+<!--![AWS diag](https://github.com/saayam-for-all/devops/blob/narang_aws_architecture_docs/Docs/Saayam_AWS_Self_Managed.png)-->
+<!--![AWS_architecture drawio png drawio](https://github.com/user-attachments/assets/dbff9a14-92c9-40e5-be2d-18ed9ae71288)-->
+![Archtectural_diagram_with_both_regions drawio](https://github.com/user-attachments/assets/79d0b62d-203d-4b49-adba-80586e81f096)
+
+
