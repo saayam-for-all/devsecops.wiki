@@ -1,4 +1,6 @@
-## **To ensure structured and efficient access management within our GitHub organization, we follow a hierarchical approach:**
+# GitHub Access and Team Organization
+
+**To ensure structured and efficient access management within our GitHub organization, we follow a hierarchical approach:**
 
 **Adding Users to the Organization**
 
