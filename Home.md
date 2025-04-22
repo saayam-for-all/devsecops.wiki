@@ -13,6 +13,49 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 ---
 
 <details>
+
+<summary>Meeting - 04/22/2025</summary>
+
+### Date & Time:
+- 04/22/2025 | 03:00PM PST
+
+### Meeting Lead:
+Aditya Bhinge
+
+### Attendees:
+- Aditya Bhinge
+- Krishnakanth
+- Varunprakash
+- Rajas
+
+### Topics Discussed:
+
+- Reviewed the project tracker and moved issues according to their statuses
+
+- Rajas presented a demo of the pulumi automation scripts, where how a user can perform manipulation using Create, edit and delete scripts through AWS console without the need of Access 
+
+- Provided an overview of the team structure and responsibilities to new joiner Varunprakash, introducing him to the ongoing initiatives of the DevSecOps team.
+
+- Next Steps: Clean current issues and decide next area of contribution next week.
+
+### Challenges/Blockers:
+
+- Sudarshan and Krishnkanth are curently stuck with creation of CD pipeline for the Mobile App Repository 
+
+- Rajas facing issue with gaining the access key from the AWS IAM Admin Account 
+
+### Action Item: 
+
+- Sudarshan and Krishnakanth will have a meeting with Divya to solve the issue with creation of CD pipeline for the Mobile App repository
+
+- Rajas to contact Mr. Rao as he is the only one to have access for the AWS IAM Admin Account 
+
+- Rajas would also resolve the bugs and create a demo video recording of his work and post in the group for everyone's understanding.
+
+</details>
+
+
+<details>
 <summary>Meeting Summary</summary>
 
 Date & Time: 8th April 2025 Tuesday 3PM (Pacific Time) PST
