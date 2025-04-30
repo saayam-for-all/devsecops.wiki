@@ -10,6 +10,56 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 ## Table of Contents  
 - Every Tuesday at 3PM PST our Devsecops Team level meeting has been scheduled.   
 
+
+---
+
+<details>
+
+<summary>Meeting - 04/29/2025</summary>
+
+### Date & Time:
+- 04/29/2025 | 03:00PM PST
+
+### Meeting Lead:
+Aditya Bhinge
+
+### Attendees:
+- Aditya Bhinge
+- Sudarshan
+- Varunprakash
+- Divya
+- Bharath
+
+### Topics Discussed:
+
+- Reviewed the project tracker and moved issues according to their statuses
+
+- Facilitated discussion how to create your own branch to push code to the repository
+
+- Additionally it was also discussed on how to test code in the repository directly
+
+- Everyone presented their work(code and its functioning)
+
+- Rearrangement of permissions and creation of more user jobs for specific services
+
+- Next Steps: Clean current issues and decide next area of contribution next week.
+
+
+### Challenges/Blockers:
+
+- Minor bugs in the code, which would be fixed soon
+
+### Action Item: 
+
+- Sudarshan to deploy his code into the repository by today EOD
+
+- Bharath to perform testing of the code by this week
+
+- Divya to connect with ML team for unit testing understanding for the ML repo
+
+</details>
+
+
 ---
 
 <details>
