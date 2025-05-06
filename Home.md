@@ -10,6 +10,49 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 ## Table of Contents  
 - Every Tuesday at 3PM PST our Devsecops Team level meeting has been scheduled.   
 
+<details>
+
+<summary>Meeting - 04/29/2025</summary>
+
+### Date & Time:
+- 05/06/2025 | 03:00PM PST
+
+### Meeting Lead:
+Aditya Bhinge
+
+### Attendees:
+- Aditya Bhinge
+- Sam
+- Varunprakash
+- Divya
+- Rajas
+- Harshitha
+
+### Topics Discussed:
+
+- Reviewed the project tracker and moved issues according to their statuses
+
+- Onboarded new members by making them understand about their roles and responsibilities and assigned them tasks
+
+- Next Steps: Clean current issues and decide next area of contribution next week.
+
+
+### Challenges/Blockers:
+
+- Delays in approvals of access for IAM permissions
+
+- Issues in file for code coverage 
+
+### Action Item: 
+
+- Varun to assign IAM permissions to all resources
+
+- Sam and Harshitha to work on creating CI Pipeline for ML repo
+
+- Divya to connect with Sugandha to resolve issues in file for code coverage
+
+</details>
+
 
 
 <details>
