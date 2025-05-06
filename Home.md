@@ -12,7 +12,7 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
 <details>
 
-<summary>Meeting - 04/29/2025</summary>
+<summary>Meeting - 05/06/2025</summary>
 
 ### Date & Time:
 - 05/06/2025 | 03:00PM PST
