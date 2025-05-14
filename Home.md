@@ -12,6 +12,52 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
 <details>
 
+<summary>Meeting - 05/13/2025</summary>
+
+### Date & Time:
+- 05/13/2025 | 03:00PM PST
+
+### Meeting Lead:
+Aditya Bhinge
+
+### Attendees:
+- Aditya Bhinge
+- Rao
+- Varunprakash
+- Divya
+- Rajas
+- Harshitha
+
+### Topics Discussed:
+
+- Reviewed the project tracker and moved issues according to their statuses
+
+- Onboarded new members by making them understand about their roles and responsibilities and assigned them tasks
+
+- Discussion on Pulumi scripts to switch regions to Virginia and Ireland based on need.
+
+- Questions were answered by Rao on various topics such as architecture, console, Pulumi scripts, and resource consumption.
+
+- A demo was given by Rao explaining the behind-the-scenes processes and architecture of the new user login/signup page.
+
+- Next Steps: Clean current issues and decide next area of contribution next week.
+
+
+### Challenges/Blockers:
+
+- ML repo progress halted due to incomplete Unit testing from ML team 
+
+### Action Item: 
+
+- Varun to create documentation about all the policies and services to be created
+
+- Dhruva to work with Harshitha and Sam on issue#26
+
+- Divya to connect with Sugandha to resolve issues in file for code coverage
+
+</details>
+
+
 <summary>Meeting - 05/06/2025</summary>
 
 ### Date & Time:
