@@ -51,12 +51,13 @@ Aditya Bhinge
 
 - Varun to create documentation about all the policies and services to be created
 
-- Dhruva to work with Harshitha and Sam on issue#26
+- Dhruva to work with Harshitha and Sam on issue#27
 
 - Divya to connect with Sugandha to resolve issues in file for code coverage
 
 </details>
 
+<details>
 
 <summary>Meeting - 05/06/2025</summary>
 
