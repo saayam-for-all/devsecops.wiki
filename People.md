@@ -1,6 +1,6 @@
 If you have any queries regarding any of the below areas, please reach out to the following people mentioned 
 
-Any General issues:- Aditya(Project Manager)
+Any General issues:- Charvitha Kota(Project Manager)
 
 CI/CD Pipeline:- Arjun and Divya
 
