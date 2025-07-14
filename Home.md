@@ -8,7 +8,7 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
 ---
 ## Table of Contents  
-- Every Tuesday at 3PM PST our Devsecops Team level meeting has been scheduled.   
+- Every Friday at 5:30PM PST our Devsecops Team level meeting has been scheduled.   
 
 <details>
 
