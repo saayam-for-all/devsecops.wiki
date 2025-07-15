@@ -5,7 +5,8 @@ The repository is configured with GitHub Actions for continuous integration and 
 
 Recent workflow runs were triggered using the sonarqube-test branch. However, both runs failed due to startup errors. Although the workflows are present, the CI/CD pipeline may require additional debugging to function correctly.
 
-Branch Overview
+Branch Overview:
+
 main – Exists
 This is the default and primary branch of the repository.
 
@@ -21,5 +22,6 @@ This branch is also not available. It may be created if needed for quality assur
 sonarqube-test – Exists
 This branch was used to run the GitHub Actions workflows, but it does not follow standard naming conventions. It is recommended to align this with the established branch structure if applicable.
 
-Notes
+Notes:
+
 While CI/CD support is technically in place, the branch structure does not currently follow the standard convention across repositories. It is recommended to create and maintain consistent branches such as dev, test, and qa to align with project standards and enable smoother automation and collaboration.
