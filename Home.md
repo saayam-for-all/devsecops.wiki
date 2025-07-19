@@ -7,8 +7,16 @@ This document provides a consistent and organized summary of our weekly DevSecOp
 Meeting summaries will be regularly documented and added to the Wiki section of the project repository. These records will remain publicly accessible to encourage collaboration and maintain visibility into team progress.
 
 ---
-## Table of Contents  
-- Every Friday at 4:30PM PST our Devsecops Team level meeting has been scheduled.   
+## Guidelines for the documentation:
+
+ Date & Time: Friday (Weekly) - 04:30 PM PST - Pacific Time (USA)
+
+ Attendees: Rao, Varunprakash, Rajas, Charvitha, Monica
+
+ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
+
+ Action Items: [List of action items with assigned owners and deadlines, if applicable]
+
 
 <details>
 
@@ -75,9 +83,7 @@ Charvitha Kota
 
 </details>
 
-
-
-</details>
+<details>
 
 <summary>Meeting - 05/13/2025</summary>
 
