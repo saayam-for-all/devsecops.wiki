@@ -8,9 +8,76 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
 ---
 ## Table of Contents  
-- Every Friday at 5:30PM PST our Devsecops Team level meeting has been scheduled.   
+- Every Friday at 4:30PM PST our Devsecops Team level meeting has been scheduled.   
 
 <details>
+
+<summary>Meeting - 07/18/2025</summary>
+
+### Date & Time:
+- 07/18/2025 | 04:30PM PST
+
+### Meeting Lead:
+Charvitha Kota
+
+### Attendees:
+- Charvitha
+- Rao
+- Varun prakash
+- Rajas
+- Monica
+- Rugved
+
+### Topics Discussed:
+- Introduction of new members
+- Overview of DevSecOps goals & responsibilities
+- Wiki and documentation practices
+- DevSecOps CI/CD architecture using GitHub Actions
+- Tools in use: GitHub, Netlify, SonarQube, AWS S3, Route53, Netigrity
+- MVP 0.5 hosting plan
+- Static Application Security Testing (SAST)
+- Code coverage expectations and practices
+- SonarQube EC2 setup
+### Training & Learning:
+- Overview of DevSecOps concepts for new members
+- How the CI/CD pipeline works (test → dev → main)
+- GitHub Actions vs Jenkins
+- Hosting infrastructure and flow for web and mobile apps
+- Code coverage tools for JavaScript (React) and Java
+- Difference between web app and mobile app delivery
+- Understanding SAST integration (SonarQube)
+### Plan:
+- Transition deployment from Netlify to AWS S3 for MVP 0.5
+- Enforce code coverage and security testing across all repos
+- Maintain descending order of meeting notes in the wiki
+- Formalize access request tracking using GitHub Issues
+### Challenges/Blockers:
+- Limited compute resources with free-tier services like Netlify
+- Ensuring uniform SAST and test coverage across multiple microservices
+- Manual management of access requests (Google Form)
+- Low QA representation in DevSecOps discussions
+### Collaboration & Coordination:
+- Monica & Rugved to support SonarQube integration
+- Rashmi to assist in AWS S3 bucket access
+- Charvita & QA team to collaborate on test automation
+- Varun to manage access and transition request tracking
+### Action Item:
+- Update GitHub Actions for test/dev/main
+- Add SonarQube into CI pipelines
+- Move meeting notes into separate wiki pages
+- Create GitHub Issues page for DevSecOps access requests
+- Improve documentation around architecture and build
+### Decisions Made:
+- Use SonarQube Community Edition for SAST
+- Host final production build on AWS S3 with Route53
+- Use GitHub Issues for access request management
+- Maintain 80–90% code coverage minimum per repo
+
+</details>
+
+
+
+</details>
 
 <summary>Meeting - 05/13/2025</summary>
 
