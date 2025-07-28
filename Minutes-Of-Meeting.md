@@ -17,6 +17,37 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
+<details>
+
+<summary>Meeting - 07/25/2025</summary>
+
+### Date & Time:
+- 07/25/2025 | 04:30PM PST
+
+### Attendees:
+- Charvitha 
+- Rao
+- Varun
+- Monica
+- Rajas
+- Rugved
+- Rohit
+
+### Topics Discussed:
+
+- The meeting discussed the high-level architecture of the infrastructure, which spans two AWS regions: Virginia and Ireland, with environments including dev, QA, staging, and production. Emphasis was placed on the importance of using Pulumi scripts for infrastructure as code, particularly for database instances. The team is transitioning from GitHub Actions to GitHub compute for build processes due to Netlify's build time limits. SonarQube is being used for static application security testing. Task assignments were reviewed, including those for build support, SonarQube integration, and collaboration with the QA team. The team was advised to maintain a mix of USA and India engineers for 24/7 support.
+
+### Action Item:
+
+- Assign a task to Arjun Pati to update the GitHub Actions for the web app repository to use GitHub's compute resources instead of Netlify.
+- Monica to Create a table on the wiki page with details on the build support, test support, and code coverage for each repository and branch.
+- Check with Siva and others on the progress of integrating SonarQube and the status of SAST and DAST coverage.
+- Varun and Nanditha Design a form to collect ID proofs from users who are granted admin access to GitHub or AWS, and store the information in a secure S3 bucket.
+- Rakesh and Varun to Collaborate with the QA team to integrate their test automation scripts into the build process and generate code coverage.
+
+
+</details>
+
 
 <details>
 
