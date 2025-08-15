@@ -19,30 +19,6 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
 <details>
 
-<summary>Meeting - 08/15/2025</summary>
-
-**Date & Time:** 08/15/2025 | 10:00 AM PST
-
-**Attendees:** Rao Bhethanabotla, Madhuri Katta, Manojna Angara, Saket Thorat, Anmol Bhatta, Likith Kumar Vuchooru, Sathya Gundla, Maharshi Prajapati.
-
-**Topics Discussed:** 
-* AWS services for backend: EventBridge, Parameter Store, ElastiCache.
-* Goal: Create a centralized ElastiCache instance (saayam_dev_cache) to be used by both Java and Python-based microservices.
-* Initial setup to be done manually in AWS by creating a small, low-cost demo Elastic Cache for testing, then upgrading to a larger instance for production once validated.
-* Need to recruit additional Java and Python contributors for this work.
-* Requirement to create a wiki page documenting ElastiCache setup and usage.
-* Demo to be presented in a future scrum call once Java and Python integrations are ready.
-
-**Action Items:**  
-* Madhuri & Manojna: Set up initial ElastiCache instance in AWS.
-* Recruit more Java & Python engineers to join the project.
-* Draft a wiki page with setup instructions and use cases for ElastiCache.
-
-</details>
-
-
-<details>
-
 <summary>Meeting - 08/14/2025</summary>
 
 **Date & Time:** Thursday (Weekly) - 4:00 PM PST (14th August 2025)  
