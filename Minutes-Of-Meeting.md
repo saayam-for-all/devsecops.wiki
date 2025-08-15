@@ -32,6 +32,7 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 - An additional issue from the WebApp team was raised and redirected to a WebApp team member for further clarification.
 
 **Action Items:**  
+- **Issue #44:** Rohit and Sathya to work together on this item (assigned earlier in the week).
 - All major access issues resolved during the meeting.  
 - No significant blockers identified beyond the resolved access issues.
 
