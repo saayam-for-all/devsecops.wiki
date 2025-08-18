@@ -18,6 +18,29 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 <details>
+<summary>Meeting - 08/18/2025</summary>
+
+**Date & Time:** Monday (Weekly) - 4:00 PM PST (18th August 2025)  
+
+**Attendees:** Anisha, Mrunali, Rao, Varun, Sai Charan, Bharath, Sai Srenivas, Devansh, Miloni, Aditya, Samanvitha, Sindhu, Shubh, Md Ishar, Srijith, Leif  
+
+**Topics Discussed:**  
+- **New volunteer onboarding:** Rao led a discussion to help new members understand the current architecture of the Saayam system.  
+- **DevSecOps focus areas:** Broke down into three parts — Build, Infrastructure, and QA.  
+- **Explanations given:** Pulumi, SonarQube (SAST/DAST), and GitHub Actions were explained at a high level for the benefit of new members.  
+- **Test/Dev:** Discussed S3 → Lambda functions integration.  
+- **Build support:** Need for a new wiki page covering repo name, programming language, and pending issues.  
+- **PMs poll:** Sai Radey and Bharath volunteered to help with coordination.  
+- **QA:** Leif to work with WebApp’s QA team; documentation to be routed to DevSecOps.  
+
+**Action Items:**  
+- Create a new wiki page for build support details.  
+- PMs to follow up with members to accurately understand the status of each issue.  
+- Rohit and Sathya continuing work on **Issue #44** (assigned earlier in the week).  
+
+</details>
+
+<details>
 
 <summary>Meeting - 08/14/2025</summary>
 
