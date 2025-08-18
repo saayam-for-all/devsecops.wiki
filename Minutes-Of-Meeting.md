@@ -35,8 +35,7 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
 **Action Items:**  
 - Create a new wiki page for build support details.  
-- PMs to follow up with members to accurately understand the status of each issue.  
-- Rohit and Sathya continuing work on **Issue #44** (assigned earlier in the week).  
+- PjMs to follow up with members to accurately understand the status of each issue.  
 
 </details>
 
