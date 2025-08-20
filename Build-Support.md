@@ -5,4 +5,4 @@
 |  webapp                |       ReactJS            |    Test                    |    -                      |      yes            |   yes               |        not yet integrated         |      yes            |                  |          Rashmi        |
 |mobileapp        | React Native    | main | not yet completed |not yet completed |- |- | not yet completed |- |- |
 |volunteer | Java | test/dev | - | yes|- | -| -|- |Arjun|
-
+|ai| Python | main/test/dev |- |yes |-|-|not yet completed|-|Divya |
