@@ -6,3 +6,5 @@
 |mobileapp        | React Native    | main | not yet completed |not yet completed |- |- | not yet completed |- |- |
 |volunteer | Java | test/dev | - | yes|- | -| -|- |Arjun|
 |ai| Python | main/test/dev |- |yes |-|-|not yet completed|-|Divya |
+|ml| Python| -|-|No|-|-|not yet completed|-|-|
+|request|Python|main|-|yes|-|-|-|-|-|
