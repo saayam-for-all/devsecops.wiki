@@ -1,6 +1,6 @@
-# 🌟 Get Started in DevSecOps
+# Get Started in DevSecOps
 
-Welcome to the **DevSecOps team at Saayam**! 🎉  
+Welcome to the **DevSecOps team at Saayam For All**!   
 This page is here to answer common questions new members have and guide you through your first steps.  
 
 ---
@@ -18,8 +18,7 @@ Follow these links **in order**:
 
 ✅ After going through these, you should understand:  
 - The **overall project goals**  
-- The **system architecture** and where DevSecOps fits in  
-- How **CI/CD pipelines** are set up  
+- The **system architecture** and where DevSecOps fits in   
 - How to access and interact with our **AWS environments**  
 
 ---
@@ -32,7 +31,7 @@ Once you’ve finished the beginner task, think about:
 - What new skills you’d like to learn  
 
 Then, check our open issues here:  
-👉 [DevSecOps Open Issues](https://github.com/saayam-for-all/devsecops/issues)  
+ [DevSecOps Open Issues](https://github.com/saayam-for-all/devsecops/issues)  
 
 ---
 
@@ -48,34 +47,27 @@ They’ll help align you with the right issue.
 
 ---
 
-## ❓ Frequently Asked Questions  
+## Frequently Asked Questions  
 
 **Q: Where do I start if I know nothing about DevSecOps?**  
-👉 Start with the beginner task (Step 1). It’s designed to get you familiar with our system quickly.  
+Start with the beginner task (Step 1). It’s designed to get you familiar with our system quickly.  
 
 **Q: Do I need prior experience in security or DevOps?**  
-👉 Not at all! Many members are learning as they go. Just let us know what you want to learn.  
+Not at all! Many members are learning as they go. Just let us know what you want to work on.  
 
 **Q: Who do I reach out to if I’m stuck?**  
-👉 Your first points of contact are the **Project Managers (PjMs)** and **Product Managers (PMs)**.  
+Your first points of contact are the members assigned to the issue you are working on. If there's no movement there then reach out to **Project Managers (PjMs)** and **Product Managers (PMs)**. Weekly meetings are scheduled to bring alignment between members.
 
 **Q: Can I switch to a different task later?**  
-👉 Yes! If you find something else more aligned with your interests, just let the PjM/PM know.  
+Yes! If you find something else more aligned with your interests, just let the PjM/PM know.  
 
 **Q: How do I track my progress?**  
-👉 Use the **Kanban board** in GitHub Projects:  
+Use the **Kanban board** in GitHub Projects:  
 - **In Progress** → Tasks you’re actively working on (including pre-readings).  
 - **Blocked** → Tasks where you need support.  
 - **To Do** → Leave tasks here if you haven’t started.  
 
 ---
-
-## ✅ Next Steps for You  
-1. Complete the **beginner task** (Step 1).  
-2. Identify areas you’d like to work on.  
-3. Browse the [open issues](https://github.com/saayam-for-all/devsecops/issues).  
-4. Reach out to teammates or PjMs/PMs for alignment.  
-5. Start contributing 🚀  
 
 Welcome aboard — we’re glad to have you here! 💡  
 
