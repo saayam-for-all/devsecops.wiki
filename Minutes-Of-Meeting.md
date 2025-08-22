@@ -18,6 +18,30 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 <details>
+<summary>Meeting - 08/21/2025</summary>
+
+**Date & Time:** Thursday (Weekly) - 4:00 PM PT (21st August 2025)  
+
+**Attendees:** Rao, Varunprakash, Anisha, Anmol, Nandhiniumesh, Rohit, Sathya, Asmita, Krishna, Mohammed Kaleem, Rakesh Vasa  
+
+**Topics Discussed:**  
+- With Varun offboarding, new points of contact will be the Project Managers (PjMs) and Product Managers (PMs). New onboardees should reach out to these members for queries.  
+- Reviewed the current architecture of the DevSecOps system, including AWS systems being split across Europe and the US. Highlighted the need to handle data differently due to data privacy rules like GDPR.  
+- Introduced Pulumi and the concept of Infrastructure as Code (IaC) for consistent instance duplication. PjMs and PMs are seeking members with Pulumi experience or interest in learning it.  
+- Emphasized the need for DevSecOps members to follow consistent nomenclature aligned with standard practices, and to encourage other members to do the same.  
+
+**Action Items:**  
+- PjM is looking for **2 members with SonarQube experience** to work on Issue #47.  
+- PjM is also looking for **2 members to take up Issue #49** related to IAM on AWS using scripts (Python, Boto3, or AWS CLI).  
+- All members should update the Kanban board appropriately:  
+  - **In Progress** → Issues you are actively working on (including pre-readings).  
+  - **Blocked** → Issues where you need support.  
+  - **To Do** → Leave only if you are not actively working on the task.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 08/18/2025</summary>
 
 **Date & Time:** Monday (Weekly) - 4:00 PM PST (18th August 2025)  
