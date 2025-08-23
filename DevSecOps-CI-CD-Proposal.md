@@ -11,7 +11,7 @@ We are using following CI/CD pipelines in our webapp repo to build our web appli
 * When code is pushed to "main" branch of "webapp" repo, code gets built and pushed to netlify.app and changes are seen from [saayam.netlify.app](https://test-saayam.netlify.app/) site. Only team leads move the code from dev branch to main branch with a minimum of two approvals and 90% code coverage. After pushing the changes, you need to verify your changes from our main site.
 * We do have one more domain for the code pushed to AWS S3. https://test.help-for-everyone.org/. You need to use this site to test the code that is moved to AWS S3 before moving to our production site. 
 * Finally, the code will be moving to production in AWS S3. You need to test this using our production site - https://saayamforall.org/
-* If you are creating a local branch, it should follow a specific naming convention: <yourname>_<feature/bug detail>_<GitHubIssue#>
+* If you are creating a local branch, it should follow a specific naming convention: yourname_feature/bug detail_GitHubIssueNum
 
 
 
