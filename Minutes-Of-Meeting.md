@@ -34,6 +34,7 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 **Action Items:**  
 - Anisha to reach out to Leif and Rao for clarity on how to close issues in the DevSecOps team. Scrum calls are also a place to raise such concerns.  
 - **Issue #49** identified as a high-priority issue (AWS cost increases) and requires more contributors.  
+- **Issue #51** Uzair to reach out to Anmol to figure out CloudWatch access issues.
 - Reminder: The only networks we use are in **Virginia** or **Ireland** regions. All other VPCs will be deleted. Within those regions, only **saayam-vpc** should be used.  
 - New volunteers should be onboarded to take up older issues like **Issue #1** and **Issue #5**, which are on the In-Progress board but haven’t moved in over a month.  
 
