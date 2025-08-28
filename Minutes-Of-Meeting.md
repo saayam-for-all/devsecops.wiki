@@ -18,6 +18,29 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 <details>
+<summary>Meeting - 08/28/2025</summary>
+
+**Date & Time:** Thursday (Weekly) - 4:00 PM PT (28th August 2025)  
+
+**Attendees:** Anisha Kaul, Sathwik, Rakesh Vasa, Sathya Gundla, Pavan Pallapu, Rohit Ganesh, Anmol Bhatta, Rugved  
+
+**Topics Discussed:**  
+- **Issue #44 (PR created by Rohit & Sathya):** Discussed the process for reviewing and getting the code accepted into the test branch. Additional help required from Rao and Leif — Rohit and Anisha will reach out.  
+- **Cost issues:** Revisited the ongoing AWS cost concerns. Anmol reiterated the importance of using only our existing VPCs.  
+- **Issue #46:** Rakesh is currently working on this after successfully finishing Issue #37; team waiting to see how to close it out.  
+- **Issue #43:** Reopened due to errors seen after initial closure. Sathwik is in contact with Arjun to help resolve and close it.  
+- **Team engagement:** Discussed the need to engage more members in the DevSecOps group to have more capacity for issue resolution.  
+
+**Action Items:**  
+- Anisha to reach out to Leif and Rao for clarity on how to close issues in the DevSecOps team. Scrum calls are also a place to raise such concerns.  
+- **Issue #49** identified as a high-priority issue (AWS cost increases) and requires more contributors.  
+- Reminder: The only networks we use are in **Virginia** or **Ireland** regions. All other VPCs will be deleted. Within those regions, only **saayam-vpc** should be used.  
+- New volunteers should be onboarded to take up older issues like **Issue #1** and **Issue #5**, which are on the In-Progress board but haven’t moved in over a month.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 08/21/2025</summary>
 
 **Date & Time:** Thursday (Weekly) - 4:00 PM PT (21st August 2025)  
