@@ -23,9 +23,7 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 **Date & Time:** September 11, 2025 – 4:00 PM PT  
 
 **Attendees:**  
-Anisha Kaul, Divya Tanwar, Krishna Chaitanya, Rohit Ganesh, Sai Putha,  
-Aishwarya Jadhav, Anmol Bhatta, Shweta Badagu, Ashirwad Srivastava, Nolan Serrao,  
-Harshitha Gavvala, Sathya Gundla, Mohammad Nadeem, Rakesh Vasa  
+Anisha Kaul, Divya Tanwar, Krishna Chaitanya, Rohit Ganesh, Sai Putha, Aishwarya Jadhav, Anmol Bhatta, Shweta Badagu, Ashirwad Srivastava, Nolan Serrao,  Harshitha Gavvala, Sathya Gundla, Mohammad Nadeem, Rakesh Vasa  
 
 ---
 
