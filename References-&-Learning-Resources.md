@@ -1,4 +1,4 @@
-# DevSecOps References & Learning Resources
+## DevSecOps References & Learning Resources
 
 This page collects helpful videos, blogs, and documentation that team members have used to get up to speed on **AWS**, **DevOps**, and **Saayam’s systems**.  
 If you have a resource that helped you, **please add it under the relevant section** (or create a new section if needed).
