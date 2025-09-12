@@ -19,4 +19,6 @@
 |                 | test        | Python   | -              | no           | -          | -         | not yet completed | -                    | - |
 | **request**     | main        | Python   | -              | yes          | -          | -         | -             | -                       | - |
 |                 | dev         | Python   | -              | yes          | -          | -         | -             | -                       | - |
-|                 | test        | Python   | -              | yes          | -          | -         | -             | -                       | - |
+|                 | test        | Python   | -              | yes          | -          | -         | -             | -                       | - || **spatial**      | main        |   | -              | yes          | yes        | not yet integrated | yes          | -                       | - |
+|                 | dev         |   | -              | -          | -       | not yet integrated | -          | -                       | - |
+|                 | test        |   | -              |-          | -        | not yet integrated | -         | -                       | - |
