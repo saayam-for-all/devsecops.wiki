@@ -18,6 +18,85 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 <details>
+<summary>Meeting - 09/11/2025</summary>
+
+**Date & Time:** September 11, 2025 – 4:00 PM PT  
+
+**Attendees:**  
+Anisha Kaul, Divya Tanwar, Krishna Chaitanya, Rohit Ganesh, Sai Putha,  
+Aishwarya Jadhav, Anmol Bhatta, Shweta Badagu, Ashirwad Srivastava, Nolan Serrao,  
+Harshitha Gavvala, Sathya Gundla, Mohammad Nadeem, Rakesh Vasa  
+
+---
+
+### **Topics Discussed**
+
+- **CI/CD Pipeline Prioritization:**  
+  - All CI/CD pipeline issues are now considered **P0 priority**.  
+  - Nolan picked up one of the CI/CD issues during the call.  
+  - Divya shared a reference link in GitHub which Anisha updated in the tasks.  
+  - Contributors encouraged to work in groups of 2–3 for faster resolution.  
+  - Anisha will update backlog issues to reflect new tasks.  
+
+- **Lambda Layer Standardization:**  
+  - Standardization required to group similar Python versions where possible, separate others as needed.  
+  - Coordination with WebApp team will be necessary for smooth implementation.  
+
+- **Security & IAM Access:**  
+  - Krishna was provided **temporary IAM access** to check Cognito logs.  
+  - Decision made to grant **temporary IAM access** instead of full PowerUser privileges going forward.  
+  - Anisha to adjust access groups accordingly.  
+
+- **CloudWatch Integration:**  
+  - Need to ensure CloudWatch connection to capture metrics effectively.  
+  - Implement a metrics cap if required.  
+
+- **Infrastructure as Code (IaC):**  
+  - Blocker: No response from Open Source team regarding free Pulumi access.  
+  - Nolan following up; plan to wait another week before exploring alternatives.  
+
+- **Onboarding & Documentation:**  
+  - Anisha collaborating with Product PM to improve onboarding with orientation issues for new volunteers.  
+  - **Issue #39:** Documentation for onboarding  
+    - Frontend documentation completed.  
+    - Backend documentation pending — Nanditha assigned.  
+    - Backend systems to document: DynamoDB, Aurora, Redis, Route 53, Cognito, Lambda, S3, API Gateway, CloudWatch.  
+    - Nanditha to sync with Anmol and Ashirwad for context and updates.  
+
+- **Playwright Testing:**  
+  - Playwright test status set to **Testing** so QA can validate before deployment.   
+
+---
+
+### **Action Items**
+
+- **Anisha:**  
+  - Update backlog with new CI/CD tasks.  
+  - Adjust access groups to grant temporary IAM access where needed.
+  - Create new issue for onboarding process. 
+
+- **Divya:**  
+  - Shared reference documentation (link already updated in GitHub tasks).  
+
+- **Nolan:**  
+  - Continue follow-ups on Pulumi free access for another week.  
+
+- **Krishna:**  
+  - Use temporary IAM access to complete Cognito security checks.  
+
+- **Nanditha:**  
+  - Complete backend documentation for Issue #39 and sync with Anmol + Ashirwad.  
+
+- **Ashirwad:**  
+  - Assist Nanditha with backend documentation for Issue #39.  
+
+- **Rohit:**  
+  - Move Playwright testing issue status to “Testing” for QA handoff.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 08/28/2025</summary>
 
 **Date & Time:** Thursday (Weekly) - 4:00 PM PT (28th August 2025)  
