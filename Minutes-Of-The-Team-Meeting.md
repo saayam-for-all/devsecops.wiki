@@ -19,6 +19,32 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
 
 <details>
+<summary>Meeting - 09/18/2025</summary>
+
+**Date & Time:** September 18, 2025 – 4:00 PM PT  
+
+**Attendees:**  
+Sai Putha, Asmit, Krishna Chaitanya, Bharat Gurbaxani, Ashirwad Shrivastva, Rohit Ganesh, Rakesh Vasa, Uzair Syed, Sathwik, Sathya
+
+
+---
+
+### **Topics Discussed**
+
+- **Access to the sonar cube.**  
+
+- **Clearance from the QA team to finish task #44**  
+
+- **Creating beginner-friendly tasks for cloud infrastructure for pitching**  
+ 
+---
+
+### **Action Items**
+
+- **Getting clearance from the QA team for the task #44**  
+- **Bharath to create beginner friendly tasks.**
+
+<details>
 <summary>Meeting - 09/11/2025</summary>
 
 **Date & Time:** September 11, 2025 – 4:00 PM PT  
