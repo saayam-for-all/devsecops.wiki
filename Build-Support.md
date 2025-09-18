@@ -5,9 +5,9 @@
 | **webapp**      | main        | ReactJS  | -              | yes          | yes        | not yet integrated | yes          | -                       | Rashmi |
 |                 | dev         | ReactJS  | -              | yes          | yes        | not yet integrated | yes          | -                       | Rashmi |
 |                 | test        | ReactJS  | -              | yes          | yes        | not yet integrated | yes          | -                       | Rashmi |
-| **mobileapp**   | main        | React Native | not yet completed | not yet completed | - | - | not yet completed | - | - |
-|                 | dev         | React Native | not yet completed | not yet completed | - | - | not yet completed | - | - |
-|                 | test        | React Native | not yet completed | not yet completed | - | - | not yet completed | - | - |
+| **mobileapp**   | main        | React Native | not yet completed | In Progress | - | - | not yet completed | - | - |
+|                 | dev         | React Native | not yet completed | In Progress | - | - | not yet completed | - | - |
+|                 | test        | React Native | not yet completed | In Progress | - | - | not yet completed | - | - |
 | **volunteer**   | main        | Java     | -              | yes          | -          | -         | -             | -                       | Arjun |
 |                 | dev         | Java     | -              | yes          | -          | -         | -             | -                       | Arjun |
 |                 | test        | Java     | -              | yes          | -          | -         | -             | -                       | Arjun |
