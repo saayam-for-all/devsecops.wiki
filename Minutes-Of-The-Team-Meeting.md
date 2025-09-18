@@ -44,6 +44,8 @@ Sai Putha, Asmit, Krishna Chaitanya, Bharat Gurbaxani, Ashirwad Shrivastva, Rohi
 - **Getting clearance from the QA team for the task #44**  
 - **Bharath to create beginner friendly tasks.**
 
+</details>
+
 <details>
 <summary>Meeting - 09/11/2025</summary>
 
