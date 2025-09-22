@@ -14,8 +14,8 @@
 | **ai**          | main       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | dev        | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | test       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
-| **ml**          | main       | Python   | -              | no          |                     | -         | -         | not yet completed | - | - |
-|                 | dev        | Python   | -              | no          |                     | -         | -         | not yet completed | - | - |
+| **ml**          | main       | Python   | -              | no          |                     | -         | -         | not yet completed | - | Aryan |
+|                 | dev        | Python   | -              | no          |                     | -         | -         | not yet completed | - | Aryan |
 |                 | test       | Python   | -              | no          |                     | -         | -         | not yet completed | - | - |
 | **request**     | main       | Python   | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | dev        | Python   | -              | yes         |                     | -         | -         | -             | - | - |
