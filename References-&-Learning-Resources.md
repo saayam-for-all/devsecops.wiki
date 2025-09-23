@@ -17,7 +17,8 @@ If you have a resource that helped you, **please add it under the relevant secti
 ## AWS Basics
 
 - *(Add videos/articles about IAM, S3, Lambda, API Gateway, etc.)*
-
+- *What is IAM?:* https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
+- *Getting Started with AWS Identity and Access Management (IAM)*: https://aws.amazon.com/iam/getting-started/
 ---
 
 ## Security & DevSecOps
