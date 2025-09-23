@@ -1,25 +1,22 @@
-### Build Support Requirements Table  
+# 📊 Release Readiness & Risk Summary
 
-| Repository Name | Branch Name | Codebase | Issues Pending | Build Status | DevSecOps POC Member | QA Support | SonarQube | Code Coverage | Additional Requirements | Contact Person |
-|-----------------|------------|----------|----------------|-------------|---------------------|-----------|-----------|---------------|------------------------|----------------|
-| **webapp**      | main       | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
-|                 | dev        | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
-|                 | test       | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
-| **mobileapp**   | main       | React Native | not yet completed | In Progress | | - | - | not yet completed | - | - |
-|                 | dev        | React Native | not yet completed | In Progress | | - | - | not yet completed | - | - |
-|                 | test       | React Native | not yet completed | In Progress | | - | - | not yet completed | - | - |
-| **volunteer**   | main       | Java     | -              | yes         |                     | -         | -         | -             | - | Arjun |
-|                 | dev        | Java     | -              | yes         |                     | -         | -         | -             | - | Arjun |
-|                 | test       | Java     | -              | yes         |                     | -         | -         | -             | - | Arjun |
-| **ai**          | main       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
-|                 | dev        | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
-|                 | test       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
-| **ml**          | main       | Python   | -              | no          |                     | -         | -         | not yet completed | - | Aryan |
-|                 | dev        | Python   | -              | no          |                     | -         | -         | not yet completed | - | Aryan |
-|                 | test       | Python   | -              | no          |                     | -         | -         | not yet completed | - | - |
-| **request**     | main       | Python   | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | dev        | Python   | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | test       | Python   | -              | yes         |                     | -         | -         | -             | - | - |
-| **spatial**     | main       |          | -              | yes         |                     | yes       | not yet integrated | yes | - | - |
-|                 | dev        |          | -              | -           |                     | -         | not yet integrated | -   | - | - |
-|                 | test       |          | -              | -           |                     | -         | not yet integrated | -   | - | - |
+| Repository Name | Codebase     | Overall Build Readiness | QA Readiness | Issues Pending | Critical Blockers | Release Risk | Additional Notes                  | Contact Person |
+|-----------------|--------------|-------------------------|--------------|----------------|-------------------|--------------|-----------------------------------|----------------|
+| webapp          | ReactJS      | 🟢 Green               | 🟡 Yellow    | ~20            | ❌ No             | ⚠️ Medium    | QA automation pending             | Rashmi         |
+| mobileapp       | React Native | 🟡 Yellow              | 🔴 Red       | ~23            | ✅ Yes            | 🔴 High      | Builds not yet complete           | -              |
+| volunteer       | Java         | 🟢 Green               | 🟡 Yellow    | 7              | ❌ No             | ⚠️ Medium    | API validation pending            | Arjun          |
+| ai              | Python       | 🟢 Green               | 🟡 Yellow    | 3              | ❌ No             | ⚠️ Medium    | Coverage missing                  | Divya          |
+| ml              | Python       | 🔴 Red                 | 🔴 Red       | -              | ✅ Yes            | 🔴 High      | Build failing, no QA support      | Aryan          |
+| request         | Python       | 🟢 Green               | 🔴 Red       | -              | ❌ No             | ⚠️ Medium    | No QA automation yet              | -              |
+
+---
+
+## 🔑 Legend  
+
+- 🟢 Green = Ready / Stable  
+- 🟡 Yellow = Partial / Needs Work  
+- 🔴 Red = Blocked / High Risk  
+- ✅ Yes = Completed / Available  
+- ❌ No = Not Completed / Missing  
+- ⏳ In Progress = Work Ongoing  
+- ⚠️ Not Integrated / Partial = Setup pending or partially done  
