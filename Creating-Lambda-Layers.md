@@ -35,7 +35,7 @@ We will use Numpy as an example to create a lambda layer for. We will use **Pyth
 * Navigate to the directory the contents were extracted to. Right-click on the python folder (this was the folder that the contents were extracted into), and compress to ZIP.
 
 
-## Option 2: Use Docker to create the ZIP
+### Option 2: Use Docker to create the ZIP
 * Navigate to a directory where you will create the lambda layer using Docker
 * Using the terminal, create a directory called **numpy-lambda-layer** and cd into the directory. This is where the `Dockerfile` will be stored and the final zipped layer.
 ```
