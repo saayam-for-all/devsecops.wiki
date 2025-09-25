@@ -15,7 +15,7 @@ python/              # Required top-level directory
 ```
 
 ***
-## Creating ZIP
+## Step 1: Creating ZIP
 We will use Numpy as an example to create a lambda layer for. We will use **Python 3.13** interpreter and require the **manylinux wheel** format for the **x86-64 architecture**.
 
 ### Option 1: Navigate to the download files
@@ -71,8 +71,33 @@ COPY --from=builder /numpy-layer.zip /numpy-layer.zip
 * Build the Docker image by running the following in the command terminal from the directory containing your `Dockerfile`. This will build the Docker image with `numpy` installed. 
 `docker build -t numpy-builder .`
 
-*
+* After the build above completes, extract the `numpy-layer.zip` using the following Docker commands below. This will create a `numpy-layer.zip` file in your current directory, ready for upload to AWS Lambda.
+```
+# Create a temporary container from the 'builder' stage
+docker create --name temp-container numpy-builder --from builder
 
+# Copy the zipped layer file from the container to your local machine
+docker cp temp-container:/numpy-layer.zip .
+
+# Remove the temporary container
+docker rm temp-container
+```
+
+
+> Note: When creating a Lambda Layer for psycopg2 or any other libraries, you will need to update the Dockerfile with the appropriate requirements.
+
+
+***
+## Step 2: Upload to AWS
+* Log into your AWS Console
+* Go to Lambda service
+* Go to Layers on the left hand side menu
+* Click on **Create Layer**
+* Add the details for your Lambda Layer, and upload the ZIP file from the directory you created the ZIP for the library.
+* **Note:** Ensure the **_Compatible Architecture_** and the **_Compatible Runtimes_** match what was used when creating the ZIP layer.
+* Click on Create to create the Layer
+
+<img width="1273" height="740" alt="{C32D0303-C1C3-4331-AED1-D9AF33E4D51D}" src="https://github.com/user-attachments/assets/db1dce1c-2a51-45b1-8c61-3522a298664b" />
 
 
 
