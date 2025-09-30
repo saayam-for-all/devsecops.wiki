@@ -20,9 +20,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **request**     | main       | Python   | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | dev        | Python   | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | test       | Python   | -              | yes         |                     | -         | -         | -             | - | - |
-| **spatial**     | main       |  Python        | -              | No         |                     | No       | not yet integrated | yes | - | - |
+| **spatial**     | main       |  Python        | -              | No         |                     | No       | not yet integrated | No | - | - |
 |                 | dev        |  Python        | -              | No           |                     | No        | not yet integrated | -   | - | - |
 |                 | test       |  Python        | -              | No           |                     | No         | not yet integrated | -   | - | - |
-| **database**     | main       |  -        | -              | -         |                     | No       | not yet integrated | yes | - | - |
+| **database**     | main       |  -        | -              | -         |                     | No       | not yet integrated | - | - | - |
 |                 | dev        |  -        | -              | -           |                     | No        | not yet integrated | -   | - | - |
 |                 | test       |  -        | -              | -           |                     | No         | not yet integrated | -   | - | - |
