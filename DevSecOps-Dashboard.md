@@ -1,6 +1,6 @@
 # 🚀 DevSecOps Build & Code Quality Dashboard
 _Please do not edit/change structure before reaching out to the DevSecOps team_
-| Repository Name | Branch Name | Codebase | Issues Pending | Build Status | DevSecOps POC Member | QA Support | SonarQube | Code Coverage | Additional Requirements | Contact Person |
+| Repository Name | Branch Name | Codebase | Issues Pending | Build Status | DevSecOps POC Member | QA Support | SonarQube | Code Coverage | Additional Requirements | Team level POC |
 |-----------------|------------|----------|----------------|-------------|---------------------|-----------|-----------|---------------|------------------------|----------------|
 | **webapp**      | main       | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
 |                 | dev        | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
@@ -23,3 +23,6 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **spatial**     | main       |  Python        | -              | No         |                     | No       | not yet integrated | yes | - | - |
 |                 | dev        |  Python        | -              | No           |                     | No        | not yet integrated | -   | - | - |
 |                 | test       |  Python        | -              | No           |                     | No         | not yet integrated | -   | - | - |
+| **database**     | main       |  -        | -              | -         |                     | No       | not yet integrated | yes | - | - |
+|                 | dev        |  -        | -              | -           |                     | No        | not yet integrated | -   | - | - |
+|                 | test       |  -        | -              | -           |                     | No         | not yet integrated | -   | - | - |
