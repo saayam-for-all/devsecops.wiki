@@ -17,13 +17,17 @@ If you have a resource that helped you, **please add it under the relevant secti
 ## AWS Basics
 
 - *(Add videos/articles about IAM, S3, Lambda, API Gateway, etc.)*
-- *What is IAM?:* https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
-- *Getting Started with AWS Identity and Access Management (IAM)*: https://aws.amazon.com/iam/getting-started/
+- **What is IAM?:** https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
+- **Getting Started with AWS Identity and Access Management (IAM)**: https://aws.amazon.com/iam/getting-started/
 ---
 
 ## Security & DevSecOps
 
 - *(Add resources about Cognito, IAM, SonarQube, security best practices)*
+- **Amazon Cognito Documentation:** https://docs.aws.amazon.com/cognito/
+- **Getting started with Amazon Cognito:** https://aws.amazon.com/cognito/getting-started/
+- **Amazon Cognito User Pools Developer Guide:** https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools.html
+- **Amazon Cognito Identity Pools (Federated Identities) Developer Guide:** https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-identity.html
 
 ---
 
