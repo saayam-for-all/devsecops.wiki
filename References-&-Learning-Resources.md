@@ -31,7 +31,7 @@ If you have a resource that helped you, **please add it under the relevant secti
 
 ---
 
-##Infrastructure as Code (IaC) - Pulumi
+## Infrastructure as Code (IaC) - Pulumi
 
 - **Describe Pulumi (IaC).**
 
