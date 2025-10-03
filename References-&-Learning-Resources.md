@@ -33,7 +33,7 @@ If you have a resource that helped you, **please add it under the relevant secti
 
 ## Infrastructure as Code (IaC) - Pulumi
 
-- **Describe Pulumi (IaC).**
+**What is Pulumi (IaC)?.**
 
 - Pulumi is a platform that allows us to use standard programming languages like Python, JavaScript or Go to control cloud resources.  Code may be written in the same manner as programs, eliminating the need to construct lengthy and complex configuration files.  This code instructs the cloud about the servers, databases, and storage you desire and Pulumi handles their creation or maintenance.
 
