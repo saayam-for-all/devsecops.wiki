@@ -15,8 +15,6 @@ If you have a resource that helped you, **please add it under the relevant secti
 ---
 
 ## AWS Basics
-
-- *(Add videos/articles about IAM, S3, Lambda, API Gateway, etc.)*
 - Why Learn AWS? : Here are some of the benefits of learning AWS:
 AWS skills are in high demand with many open job positions asking for AWS knowledge. Learning AWS can give your career a boost. Businesses are rapidly moving to the cloud for efficiency, cost savings and innovation. AWS knowledge will allow you to support this transition. 
 AWS handles undifferentiated heavy lifting involved in infrastructure management. This allows companies to focus on their core business strengths. Provides almost unlimited on-demand compute, storage and other resources with a pay-as-you-go pricing model.
@@ -36,7 +34,6 @@ https://www.linkedin.com/posts/navneet---kaur_my-first-aws-lambda-function-activ
 
 ## Security & DevSecOps
 
-- *(Add resources about Cognito, IAM, SonarQube, security best practices)*
 - **Amazon Cognito Documentation:** https://docs.aws.amazon.com/cognito/
 - **Getting started with Amazon Cognito:** https://aws.amazon.com/cognito/getting-started/
 - **Amazon Cognito User Pools Developer Guide:** https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools.html
@@ -84,8 +81,4 @@ What you will Learn & Why It Matters:
 	• Advanced Features: Loops (for_each), conditionals, and interpolation to make templates dynamic and efficient.
 	• Integrations: Combine Terraform with Ansible, Packer, Jenkins, or GitLab CI/CD for full automation pipelines.
 
-
-💡 **Tip:** When you add a resource, include:
-1. **Title & Link**
-2. *(Optional)* One line about why it’s helpful (e.g., “This video gave me a clear overview of how Lambda works.”)
 
