@@ -12,6 +12,7 @@ If you have a resource that helped you, **please add it under the relevant secti
 
 - CI/CD pipelines are the fundamental component of GitLab CI/CD. Pipelines are configured in a .gitlab-ci.yml file by using [YAML keywords](https://docs.gitlab.com/ci/yaml/).
 - CI/CD pipelines : https://docs.gitlab.com/ci/pipelines/?utm_source=chatgpt.com
+- CI/CD cheat sheet for DevOps engineer: https://serverspace.us/support/help/ci-cd-cheat-sheet-for-devops-engineer/
 
 ---
 
