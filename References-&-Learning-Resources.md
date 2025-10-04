@@ -18,7 +18,9 @@ If you have a resource that helped you, **please add it under the relevant secti
 
 - *(Add videos/articles about IAM, S3, Lambda, API Gateway, etc.)*
 - Why Learn AWS? : Here are some of the benefits of learning AWS:
-AWS skills are in high demand with many open job positions asking for AWS knowledge. Learning AWS can give your career a boost. Businesses are rapidly moving to the cloud for efficiency, cost savings and innovation. AWS knowledge will allow you to support this transition. AWS handles undifferentiated heavy lifting involved in infrastructure management. This allows companies to focus on their core business strengths. Provides almost unlimited on-demand compute, storage and other resources with a pay-as-you-go pricing model. This is extremely beneficial for startups and small companies.
+AWS skills are in high demand with many open job positions asking for AWS knowledge. Learning AWS can give your career a boost. Businesses are rapidly moving to the cloud for efficiency, cost savings and innovation. AWS knowledge will allow you to support this transition. 
+AWS handles undifferentiated heavy lifting involved in infrastructure management. This allows companies to focus on their core business strengths. Provides almost unlimited on-demand compute, storage and other resources with a pay-as-you-go pricing model.
+ This is extremely beneficial for startups and small companies.
 - What are the steps to learn AWS for beginners? : https://awsforengineers.com/blog/aws-tutorial-for-beginners-step-by-step-core-concepts/
 - **What is IAM?:** https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
 - **Getting Started with AWS Identity and Access Management (IAM)**: https://aws.amazon.com/iam/getting-started/
