@@ -60,3 +60,16 @@ AWS CloudFormation Study Material :
 1. **Title & Link**
 2. *(Optional)* One line about why it’s helpful (e.g., “This video gave me a clear overview of how Lambda works.”)
 
+
+When I first discovered Terraform, I realized how powerful it is for building automated, auditable, and version-controlled infrastructure. If you want to excel in DevOps or Cloud Engineering, mastering Terraform is non-negotiable.
+
+
+
+What you will Learn & Why It Matters:
+	• Infrastructure as Code (IaC): Manage cloud infrastructure (AWS, Azure, GCP) with repeatable templates.
+	• State Management: Track every resource and its lifecycle using terraform.tfstate for accuracy and collaboration.
+	• Modular Design: Reuse Terraform modules for networking, EC2, VPCs, and Kubernetes clusters.
+	• Remote Backends: Store Terraform state in S3 + DynamoDB or other remote stores for team collaboration.
+	• Advanced Features: Loops (for_each), conditionals, and interpolation to make templates dynamic and efficient.
+	• Integrations: Combine Terraform with Ansible, Packer, Jenkins, or GitLab CI/CD for full automation pipelines.
+
