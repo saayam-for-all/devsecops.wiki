@@ -63,7 +63,7 @@ AWS CloudFormation Study Material :
 
 When I first discovered Terraform, I realized how powerful it is for building automated, auditable, and version-controlled infrastructure. If you want to excel in DevOps or Cloud Engineering, mastering Terraform is non-negotiable.
 
-
+https://www.linkedin.com/posts/brine-ndam-ketum-6ab435231_terraform-activity-7356345525958311937-Cp3V?utm_medium=ios_app&rcm=ACoAADn3ki4B7iDkjI4PmZgAC1DOn17L0zETp8k&utm_source=social_share_send&utm_campaign=copy_link
 
 What you will Learn & Why It Matters:
 	• Infrastructure as Code (IaC): Manage cloud infrastructure (AWS, Azure, GCP) with repeatable templates.
