@@ -51,6 +51,11 @@ Terraform Course - Automate your AWS cloud infrastructure : https://www.youtube.
 
 AWS CloudFormation Sample Templates : https://github.com/aws-cloudformation/aws-cloudformation-templates
 
+AWS CloudFormation Study Material : 
+[cloudformation_study_material.pdf](https://github.com/user-attachments/files/22691538/cloudformation_study_material.pdf)
+
+
+
 💡 **Tip:** When you add a resource, include:
 1. **Title & Link**
 2. *(Optional)* One line about why it’s helpful (e.g., “This video gave me a clear overview of how Lambda works.”)
