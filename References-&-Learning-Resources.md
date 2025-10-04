@@ -27,7 +27,11 @@ AWS handles undifferentiated heavy lifting involved in infrastructure management
 - AWS Cheat Sheet – Core Services:
 [aws_cheat_sheet.pdf](https://github.com/user-attachments/files/22691552/aws_cheat_sheet.pdf)
 
-Aws IAM https://www.linkedin.com/posts/ajinkya-pame-4a752b346_aws-iam-activity-7316025806810492930-qHTj?utm_medium=ios_app&rcm=ACoAADn3ki4B7iDkjI4PmZgAC1DOn17L0zETp8k&utm_source=social_share_send&utm_campaign=copy_link
+Aws IAM
+ https://www.linkedin.com/posts/ajinkya-pame-4a752b346_aws-iam-activity-7316025806810492930-qHTj?utm_medium=ios_app&rcm=ACoAADn3ki4B7iDkjI4PmZgAC1DOn17L0zETp8k&utm_source=social_share_send&utm_campaign=copy_link
+
+Aws Lambda 
+https://www.linkedin.com/posts/navneet---kaur_my-first-aws-lambda-function-activity-7328406156698148864-z3ev?utm_medium=ios_app&rcm=ACoAADn3ki4B7iDkjI4PmZgAC1DOn17L0zETp8k&utm_source=social_share_send&utm_campaign=copy_link
 ---
 
 ## Security & DevSecOps
