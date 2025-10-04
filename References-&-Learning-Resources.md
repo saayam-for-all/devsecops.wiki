@@ -26,6 +26,8 @@ AWS handles undifferentiated heavy lifting involved in infrastructure management
 - **Getting Started with AWS Identity and Access Management (IAM)**: https://aws.amazon.com/iam/getting-started/
 - AWS Cheat Sheet – Core Services:
 [aws_cheat_sheet.pdf](https://github.com/user-attachments/files/22691552/aws_cheat_sheet.pdf)
+
+Aws IAM https://www.linkedin.com/posts/ajinkya-pame-4a752b346_aws-iam-activity-7316025806810492930-qHTj?utm_medium=ios_app&rcm=ACoAADn3ki4B7iDkjI4PmZgAC1DOn17L0zETp8k&utm_source=social_share_send&utm_campaign=copy_link
 ---
 
 ## Security & DevSecOps
