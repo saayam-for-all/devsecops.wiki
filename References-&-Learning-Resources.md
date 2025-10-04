@@ -19,8 +19,7 @@ If you have a resource that helped you, **please add it under the relevant secti
 - *(Add videos/articles about IAM, S3, Lambda, API Gateway, etc.)*
 - **What is IAM?:** https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
 - **Getting Started with AWS Identity and Access Management (IAM)**: https://aws.amazon.com/iam/getting-started/
-
-AWS Cheat Sheet – Core Services:
+- **AWS Cheat Sheet – Core Services:
 [aws_cheat_sheet.pdf](https://github.com/user-attachments/files/22691552/aws_cheat_sheet.pdf)
 ---
 
