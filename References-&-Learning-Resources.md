@@ -58,11 +58,9 @@ AWS CloudFormation Study Material :
 
 
 
-💡 **Tip:** When you add a resource, include:
-1. **Title & Link**
-2. *(Optional)* One line about why it’s helpful (e.g., “This video gave me a clear overview of how Lambda works.”)
 
 
+Why we need Terraform ?
 When I first discovered Terraform, I realized how powerful it is for building automated, auditable, and version-controlled infrastructure. If you want to excel in DevOps or Cloud Engineering, mastering Terraform is non-negotiable.
 
 https://www.linkedin.com/posts/brine-ndam-ketum-6ab435231_terraform-activity-7356345525958311937-Cp3V?utm_medium=ios_app&rcm=ACoAADn3ki4B7iDkjI4PmZgAC1DOn17L0zETp8k&utm_source=social_share_send&utm_campaign=copy_link
@@ -74,4 +72,9 @@ What you will Learn & Why It Matters:
 	• Remote Backends: Store Terraform state in S3 + DynamoDB or other remote stores for team collaboration.
 	• Advanced Features: Loops (for_each), conditionals, and interpolation to make templates dynamic and efficient.
 	• Integrations: Combine Terraform with Ansible, Packer, Jenkins, or GitLab CI/CD for full automation pipelines.
+
+
+💡 **Tip:** When you add a resource, include:
+1. **Title & Link**
+2. *(Optional)* One line about why it’s helpful (e.g., “This video gave me a clear overview of how Lambda works.”)
 
