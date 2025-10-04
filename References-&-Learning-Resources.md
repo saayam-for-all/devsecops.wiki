@@ -10,7 +10,8 @@ If you have a resource that helped you, **please add it under the relevant secti
 - **CI/CD Explained (Video):** [CI/CD Explained: The DevOps Skill That Makes You 10x More Valuable](https://www.youtube.com/watch?v=AknbizcLq4w)  
   *(Great intro for understanding how code moves from development to production automatically.)*
 
-- *(Add more CI/CD pipeline resources here)*
+- CI/CD pipelines are the fundamental component of GitLab CI/CD. Pipelines are configured in a .gitlab-ci.yml file by using [YAML keywords](https://docs.gitlab.com/ci/yaml/).
+- CI/CD pipelines : https://docs.gitlab.com/ci/pipelines/?utm_source=chatgpt.com
 
 ---
 
