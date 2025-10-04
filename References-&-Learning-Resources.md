@@ -21,7 +21,7 @@ If you have a resource that helped you, **please add it under the relevant secti
 ---
 
 ## AWS Basics
-- Why Learn AWS? : Here are some of the benefits of learning AWS:
+-** Why Learn AWS? **: Here are some of the benefits of learning AWS:
 AWS skills are in high demand with many open job positions asking for AWS knowledge. Learning AWS can give your career a boost. Businesses are rapidly moving to the cloud for efficiency, cost savings and innovation. AWS knowledge will allow you to support this transition. 
 AWS handles undifferentiated heavy lifting involved in infrastructure management. This allows companies to focus on their core business strengths. Provides almost unlimited on-demand compute, storage and other resources with a pay-as-you-go pricing model.
  This is extremely beneficial for startups and small companies.
@@ -59,15 +59,15 @@ https://www.linkedin.com/posts/navneet---kaur_my-first-aws-lambda-function-activ
 
 ## Infrastructure as Code (IaC)
 
-What is Terraform?:
+**What is Terraform?:**
  HashiCorp Terraform is an infrastructure as code tool that lets you define both cloud and on-prem resources in human-readable configuration files that you can version, reuse, and share. You can then use a consistent workflow to provision and manage all of your infrastructure throughout its lifecycle. Terraform can manage low-level components like compute, storage, and networking resources, as well as high-level components like DNS entries and SaaS features.
 More at : http://developer.hashicorp.com/terraform/intro
 
-Terraform Course - Automate your AWS cloud infrastructure : https://www.youtube.com/watch?v=SLB_c_ayRMo
+**Terraform Course - Automate your AWS cloud infrastructure** : https://www.youtube.com/watch?v=SLB_c_ayRMo
 
-AWS CloudFormation Sample Templates : https://github.com/aws-cloudformation/aws-cloudformation-templates
+**AWS CloudFormation Sample Templates **: https://github.com/aws-cloudformation/aws-cloudformation-templates
 
-AWS CloudFormation Study Material : 
+**AWS CloudFormation Study Material **: 
 [cloudformation_study_material.pdf](https://github.com/user-attachments/files/22691538/cloudformation_study_material.pdf)
 
 
