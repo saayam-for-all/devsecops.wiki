@@ -74,11 +74,11 @@ When I first discovered Terraform, I realized how powerful it is for building au
 https://www.linkedin.com/posts/brine-ndam-ketum-6ab435231_terraform-activity-7356345525958311937-Cp3V?utm_medium=ios_app&rcm=ACoAADn3ki4B7iDkjI4PmZgAC1DOn17L0zETp8k&utm_source=social_share_send&utm_campaign=copy_link
 
 What you will Learn & Why It Matters:
--       • Infrastructure as Code (IaC): Manage cloud infrastructure (AWS, Azure, GCP) with repeatable templates.
--       • State Management: Track every resource and its lifecycle using terraform.tfstate for accuracy and collaboration.
--	• Modular Design: Reuse Terraform modules for networking, EC2, VPCs, and Kubernetes clusters.
--	• Remote Backends: Store Terraform state in S3 + DynamoDB or other remote stores for team collaboration.
--	• Advanced Features: Loops (for_each), conditionals, and interpolation to make templates dynamic and efficient.
--	• Integrations: Combine Terraform with Ansible, Packer, Jenkins, or GitLab CI/CD for full automation pipelines.
+-  Infrastructure as Code (IaC): Manage cloud infrastructure (AWS, Azure, GCP) with repeatable templates.
+-  State Management: Track every resource and its lifecycle using terraform.tfstate for accuracy and collaboration.
+-  Modular Design: Reuse Terraform modules for networking, EC2, VPCs, and Kubernetes clusters.
+-  Remote Backends: Store Terraform state in S3 + DynamoDB or other remote stores for team collaboration.
+-  Advanced Features: Loops (for_each), conditionals, and interpolation to make templates dynamic and efficient.
+-  Integrations: Combine Terraform with Ansible, Packer, Jenkins, or GitLab CI/CD for full automation pipelines.
 
 
