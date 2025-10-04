@@ -14,8 +14,9 @@ If you have a resource that helped you, **please add it under the relevant secti
 - CI/CD pipelines : https://docs.gitlab.com/ci/pipelines/?utm_source=chatgpt.com
 - CI/CD cheat sheet for DevOps engineer: https://serverspace.us/support/help/ci-cd-cheat-sheet-for-devops-engineer/
 - Video Explaining CI/CD Overview : https://www.youtube.com/watch?v=scEDHsr3APg
-- CI/CD  CodePipeline is a popular Continuous Integration (CI) and Continuous Delivery (CD) tool on AWS. In this tutorial, I show you how to setup a CI / CD pipeline using CodePipeline, CDK and TypeScript. We set up two stages, test and prod. I show you how to structure your CDK code to deploy two different lambda functions
-https://youtu.be/EVDw0sdxaec?si=toIX_RE5B3nG-wyK
+- CI/CD  CodePipeline is a popular Continuous Integration (CI) and Continuous Delivery (CD) tool on AWS. In this tutorial, 
+- I show you how to setup a CI / CD pipeline using CodePipeline, CDK and TypeScript. We set up two stages, test and prod.
+-  I show you how to structure your CDK code to deploy two different lambda functions: https://youtu.be/EVDw0sdxaec?si=toIX_RE5B3nG-wyK
 
 ---
 
