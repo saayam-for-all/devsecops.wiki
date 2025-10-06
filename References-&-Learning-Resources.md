@@ -44,6 +44,7 @@ https://www.linkedin.com/posts/navneet---kaur_my-first-aws-lambda-function-activ
 - **Getting started with Amazon Cognito:** https://aws.amazon.com/cognito/getting-started/
 - **Amazon Cognito User Pools Developer Guide:** https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools.html
 - **Amazon Cognito Identity Pools (Federated Identities) Developer Guide:** https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-identity.html
+- **Beginner AWS Cognito course with examples (code snippets): https://www.youtube.com/watch?v=ajExOgOCJXY
 
 ---
 
