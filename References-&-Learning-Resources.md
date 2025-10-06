@@ -36,6 +36,9 @@ AWS handles undifferentiated heavy lifting involved in infrastructure management
 
 - Aws Lambda 
 https://www.linkedin.com/posts/navneet---kaur_my-first-aws-lambda-function-activity-7328406156698148864-z3ev?utm_medium=ios_app&rcm=ACoAADn3ki4B7iDkjI4PmZgAC1DOn17L0zETp8k&utm_source=social_share_send&utm_campaign=copy_link
+
+- Aws VPC
+https://www.youtube.com/watch?v=g2JOHLHh4rI
 ---
 
 ## Security & DevSecOps
