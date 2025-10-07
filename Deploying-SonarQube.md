@@ -24,21 +24,23 @@ sudo apt update
 sudo apt install docker.io -y
 sudo systemctl start docker
 sudo systemctl enable docker
-
+```bash
 ---
 
 
-## **3. Run SonarQube Using Docker**
-
-```bash
+3. Run SonarQube Using Docker
 sudo docker run -d --name sonarqube \
-  -p 9000:9000 \
-  sonarqube:community
-Wait ~1–2 mins for the service to be available
+-p 9000:9000 \
+sonarqube:community
+● Wait ~1–2 mins for the service to be available
+● Visit: http://<EC2-PUBLIC-IP>:9000 (e.g., http://54.204.141.246:9000)
+● Default login: admin / admin
 
-Visit: http://<EC2-PUBLIC-IP>:9000 (e.g., http://54.204.141.246:9000)
+## 4. Create a New Local Project in SonarQube
+1. Click Create Project → Create a local project
+2. Set:
+o Project Key: saayam-volunteer
+o Display Name: Saayam Volunteer
+3. Click Next
 
-Default login: admin / admin
-
-
-
+## 5. Generate Project Analysis Token
