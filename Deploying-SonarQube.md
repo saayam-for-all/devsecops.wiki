@@ -33,21 +33,21 @@ sudo docker run -d --name sonarqube \
 -p 9000:9000 \
 sonarqube:community
 ```
-● Wait ~1–2 mins for the service to be available
-● Visit: http://<EC2-PUBLIC-IP>:9000 (e.g., http://54.204.141.246:9000)
-● Default login: admin / admin
+* ● Wait ~1–2 mins for the service to be available
+* ● Visit: http://<EC2-PUBLIC-IP>:9000 (e.g., http://54.204.141.246:9000)
+* ● Default login: admin / admin
 
 ## 4. Create a New Local Project in SonarQube
-1. Click Create Project → Create a local project
-2. Set:
-o Project Key: saayam-volunteer
-o Display Name: Saayam Volunteer
-3. Click Next
+*  1. Click Create Project → Create a local project
+*  2. Set:
+>   o Project Key: saayam-volunteer
+>  o Display Name: Saayam Volunteer
+*  3. Click Next
 
 ## 5. Generate Project Analysis Token
-● Go to: ```bash My Account → Security → Generate Token ```
-● Token type: Project Analysis Token
-● Save the token (used for CLI scanner)
+* ● Go to: ```bash My Account → Security → Generate Token ```
+* ● Token type: Project Analysis Token
+* ● Save the token (used for CLI scanner)
 
 ## 6. Install Java & Maven
 ```bash
@@ -104,12 +104,12 @@ INFO: EXECUTION SUCCESS
 ## 12. View the Results
 Visit:
 http://54.204.141.246:9000/dashboard?id=saayam-volunteer
-● Quality Gate: Passed
-● Issues, Duplications, Coverage shown in dashboard
+* ● Quality Gate: Passed
+* ● Issues, Duplications, Coverage shown in dashboard
 
 
 ✅ Final Status
-● SonarQube instance: Running on EC2 (Docker)
-● GitHub project: Analyzed successfully
-● Code quality visible on custom dashboard
-● Manual scanning setup is complete and validated
+* ● SonarQube instance: Running on EC2 (Docker)
+* ● GitHub project: Analyzed successfully
+* ● Code quality visible on custom dashboard
+* ● Manual scanning setup is complete and validated
