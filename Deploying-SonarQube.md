@@ -24,6 +24,10 @@ sudo apt update
 sudo apt install docker.io -y
 sudo systemctl start docker
 sudo systemctl enable docker
+
+---
+
+
 ## **3. Run SonarQube Using Docker**
 
 ```bash
