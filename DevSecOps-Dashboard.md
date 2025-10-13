@@ -17,9 +17,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **ml**          | main       | Python   | -              | no          |      Uzair               | -         | -         | not yet completed | - | - |
 |                 | dev        | Python   | -              | no          |     Uzair                | -         | -         | not yet completed | - | - |
 |                 | test       | Python   | -              | no          |      Uzair               | -         | -         | not yet completed | - | - |
-| **request**     | main       | Python   | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | dev        | Python   | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | test       | Python   | -              | yes         |                     | -         | -         | -             | - | - |
+| **request**     | main       | Java     | -              | yes         |                     | -         | -         | -             | - | - |
+|                 | dev        | Java     | -              | yes         |                     | -         | -         | -             | - | - |
+|                 | test       | Java     | -              | yes         |                     | -         | -         | -             | - | - |
 | **spatial**     | main       |  Python        | -              | No         |                     | No       | not yet integrated | No | - | - |
 |                 | dev        |  Python        | -              | No           |                     | No        | not yet integrated | -   | - | - |
 |                 | test       |  Python        | -              | No           |                     | No         | not yet integrated | -   | - | - |
