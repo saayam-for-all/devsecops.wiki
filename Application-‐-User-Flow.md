@@ -31,7 +31,7 @@ New users can sign up, while returning users can log in or reset their password 
 6. Logout → End your session securely and return to the Home page.
 
 
-                                                      **# Flowchart **
+                                                     **# Flowchart **
 
 
 <img width="984" height="669" alt="Screenshot 2025-09-25 at 1 16 59 PM" src="https://github.com/user-attachments/assets/f4400eee-b22b-45b7-a690-684c13b0ffaa" />
