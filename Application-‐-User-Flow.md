@@ -3,7 +3,7 @@
 
 ## Navigation
 
-This application is designed to make navigation simple and intuitive. Users start on the Home page, where they can learn about the organization, explore its mission, meet the team, discover volunteer opportunities, contact the team, or make a donation. 
+The Saayam application is designed to make navigation simple and intuitive. Users start on the Home page, where they can learn about the organization, explore its mission, meet the team, discover volunteer opportunities, contact the team, or make a donation. 
 New users can sign up, while returning users can log in or reset their password if needed. Once logged in, the Dashboard becomes the main hub, allowing users to create and track service requests, apply to become volunteers, view notifications, and update their profile. Donations can be made easily, and successful payments generate a receipt for the user’s records. This flow ensures that every user, whether visiting for information, support, or volunteering, has a clear and seamless experience.
 
            
