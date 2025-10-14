@@ -39,6 +39,7 @@ https://www.linkedin.com/posts/navneet---kaur_my-first-aws-lambda-function-activ
 
 - Aws VPC
 https://www.youtube.com/watch?v=g2JOHLHh4rI
+https://medium.com/@deepeshjaiswal6734/aws-vpc-virtual-private-cloud-965b7c82110d
 ---
 
 ## Security & DevSecOps
