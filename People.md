@@ -4,7 +4,7 @@ Any General issues:- Charvitha Kota(Project Manager)
 
 CI/CD Pipeline:- Arjun and Divya
 
-AWS Infrastructure support:- Havoc, Atul Nayak and Anuraag
+AWS Infrastructure support:- Anmol, Havoc, Atul Nayak and Anuraag
 
 Nettigritty Infrastructure support:- Havoc and Rishitha
 
