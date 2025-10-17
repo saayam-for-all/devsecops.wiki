@@ -28,7 +28,7 @@ Below is the visual flow of how code moves across branches and environments:
 5. Upon approval, code is promoted to main branch — this is managed by leads and DevOps only.
 6. Once stable, DevOps promotes the build from main → AWS S3 → Production.
 
-## 🌐 3. Webapp Repository CI/CD Pipelines
+## 3. Webapp Repository CI/CD Pipelines
 
 We use the following **CI/CD pipelines** in our **webapp repository** to manage automated builds and deployments across environments.
 
