@@ -39,7 +39,7 @@ Now, on a repository level on GitHub for Java or Python based projects, this is 
 6. Upon approval, code is promoted to main branch — this is managed by leads and DevOps only.
 7. Once stable, DevOps/QA/Exec team members promote the build from main → AWS S3 → Production. [The Main deployment environments]
 
-** Automation and CI/CD Integration Proposal **
+**Automation and CI/CD Integration Proposal**
 
 - Builds are automated via GitHub Actions.
 - Testing workflows trigger on each push to test, dev, or main.
