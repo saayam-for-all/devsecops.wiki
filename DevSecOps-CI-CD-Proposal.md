@@ -30,7 +30,7 @@ Now, on a repository level on GitHub for Java or Python based projects, this is 
 
 >  **Note:** Only team leads and DevOps members can promote code from `dev` → `main` once it meets approval and coverage requirements.
 
-**Explanation of Flow:**
+**Explanation of Flow:** The goal here to have thoroughly tested code in the production. Help developers to quickly develop a new feature/bug fix, test quickly in the Test branch without waiting for approvals, improve the quality of the code with good code coverage by adding more unit tests and maintain good and stable code in the Dev branch.
 1. Developers create feature or bug branches from the Dev branch and use that base to develop feature/bug on a local-level saving progress on a Git branch titled 'yourname_feature/bug-detail_GitHubIssueNum' format.
 2. Compile and make sure that the code you got from the Dev branch is buildable. Then, start working your task to complete your feature/bug fix.
 3. Once your development work is complete, you need to refresh your local branch from the Test branch. After refresh, make sure the code is buildable in your local branch. 
