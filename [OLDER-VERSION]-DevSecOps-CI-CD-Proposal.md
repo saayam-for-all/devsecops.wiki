@@ -1,4 +1,4 @@
-Following is the proposed flow for our CI/CD using Github Actions.
+### Following is the proposed flow for our CI/CD using Github Actions.
 ![saayam-pipelines drawio](https://github.com/user-attachments/assets/688c5a19-86ae-4fcf-87d4-4b10592f5447)
 
 
@@ -12,6 +12,12 @@ We are using following CI/CD pipelines in our webapp repo to build our web appli
 * We do have one more domain for the code pushed to AWS S3. https://test.help-for-everyone.org/. You need to use this site to test the code that is moved to AWS S3 before moving to our production site. 
 * Finally, the code will be moving to production in AWS S3. You need to test this using our production site - https://saayamforall.org/
 * If you are creating a local branch, it should follow a specific naming convention: yourname_feature/bug detail_GitHubIssueNum
+
+
+### Branching Strategy Diagram
+
+<img width="803" height="583" alt="Branching_strategy_diagram drawio" src="https://github.com/user-attachments/assets/2f2eed67-1bfa-4f27-aea3-5f8d43c798e6" />
+
 
 
 
