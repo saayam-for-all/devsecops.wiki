@@ -16,6 +16,7 @@ Our pipeline is designed to maintain a clear separation between environments whi
 
 Below is the visual flow of how code moves across branches and environments:
 ![alt](url)
+
 **Explanation of Flow:**
 1. Developers create feature or bug branches from dev or test.
 2. After local build and verification, code is merged into the test branch (no code reviews required).
