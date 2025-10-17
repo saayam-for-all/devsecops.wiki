@@ -1,5 +1,8 @@
 This page provides a high-level overview of the Saayam DevSecOps pipeline, explaining the branching strategy, deployment flow, and build process across environments.
 
+High Level flow diagram - 
+![saayam-pipelines drawio](https://github.com/user-attachments/assets/688c5a19-86ae-4fcf-87d4-4b10592f5447)
+
 ## 1. Pipeline Structure
 
 Our pipeline is designed to maintain a clear separation between environments while ensuring code quality, testing coverage, and stable deployments.
@@ -15,7 +18,7 @@ Our pipeline is designed to maintain a clear separation between environments whi
 > 💡 **Note:** Only team leads and DevOps members can promote code from `dev` → `main` once it meets approval and coverage requirements.
 
 Below is the visual flow of how code moves across branches and environments:
-![alt](url)
+![DevSecOps flow](https://github.com/user-attachments/assets/d4196eb2-ce73-414b-80c0-cc79a3bae617)
 
 **Explanation of Flow:**
 1. Developers create feature or bug branches from dev or test.
