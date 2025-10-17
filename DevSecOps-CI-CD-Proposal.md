@@ -35,7 +35,7 @@ Now, on a repository level on GitHub for Java or Python based projects, this is 
 2. Compile and make sure that the code you got from the Dev branch is buildable. Then, start working your task to complete your feature/bug fix.
 3. Once your development work is complete, you need to refresh your local branch from the Test branch. After refresh, make sure the code is buildable in your local branch. 
 4. Then push your code to the Test branch for the testing. You do NOT need any approvals for merging your code to the Test branch. Make sure your changes are good. 
-5. Then, continue to add unit test cases for your work. Make sure you get good code coverage at least up to 90%. 
+5. Then, continue to add unit test cases for your work in your local branch. Make sure you get good code coverage at least up to 90%. 
 6. Then refresh your local branch with the Dev branch and make it buildable and make sure your feature is working fine one more time.
 7. Then, raise a pull request to merge your code in the Dev branch. Get your changes reviewed by two people minimum. 
 8. After getting approvals, merge your code into the Dev branch. Make sure that build on the Dev branch succeeds with your new code.
