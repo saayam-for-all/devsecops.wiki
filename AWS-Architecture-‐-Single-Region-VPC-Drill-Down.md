@@ -1,3 +1,5 @@
+
+
 # Saayam AWS Architecture
 
 ## AWS Region
@@ -37,6 +39,12 @@ Note: For Private subnets to successfully connect with s3 or internet, make sure
 ## Higher Level Architecture Diagram
 ![AWS diag](https://github.com/saayam-for-all/devops/blob/narang_aws_architecture_docs/Docs/Saayam_AWS_Self_Managed.png)
 <!--![AWS_architecture drawio png drawio](https://github.com/user-attachments/assets/dbff9a14-92c9-40e5-be2d-18ed9ae71288)-->
-![Archtectural_diagram_with_both_regions drawio](https://github.com/user-attachments/assets/79d0b62d-203d-4b49-adba-80586e81f096)
 
+
+<img width="831" height="661" alt="Archtectural_diagram_with_both_regions drawio" src="https://github.com/user-attachments/assets/c55475b2-3814-4eb1-83b6-024daffc7645" />
+
+
+# Why this diagram helpful
+
+<img width="784" height="323" alt="image" src="https://github.com/user-attachments/assets/dbb42c02-dece-4628-9f77-6ebd9772eab4" />
 
