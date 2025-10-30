@@ -29,9 +29,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **Data Engineering**     | main       | -     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | dev        | -     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | test       | -     | -              | yes         |                     | -         | -         | -             | - | - |
-| ** Data Analytics **     | main       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
+| **Data Analytics**     | main       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | dev        | Python     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | test       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
-| ** Communication **     | main       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
+| **Communication**     | main       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | dev        | Python     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | test       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
