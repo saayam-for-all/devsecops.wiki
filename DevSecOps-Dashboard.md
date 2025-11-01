@@ -1,6 +1,6 @@
 # 🚀 DevSecOps Build & Code Quality Dashboard
 _Please do not edit/change structure before reaching out to the DevSecOps team_
-| Repository Name | Branch Name | Codebase | Issues Pending | Build Status | DevSecOps POC Member | QA Support | SonarQube | Code Coverage | Additional Requirements | Team level POC |
+| Repository Name | Branch Name | Codebase | Issues Pending | Build Status | DevOps Members | QA Support | SonarQube | Code Coverage | Additional Requirements | Team level POC |
 |-----------------|------------|----------|----------------|-------------|---------------------|-----------|-----------|---------------|------------------------|----------------|
 | **webapp**      | main       | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
 |                 | dev        | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
