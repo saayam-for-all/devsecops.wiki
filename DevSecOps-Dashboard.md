@@ -2,9 +2,9 @@
 _Please do not edit/change structure before reaching out to the DevSecOps team_
 | Repository Name | Branch Name | Codebase | Issues Pending | Build Status | DevOps Members | QA Support | SonarQube | Code Coverage | Additional Requirements | Team level POC |
 |-----------------|------------|----------|----------------|-------------|---------------------|-----------|-----------|---------------|------------------------|----------------|
-| **webapp**      | main       | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
-|                 | dev        | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
-|                 | test       | ReactJS  | -              | yes         |                     | yes       | not yet integrated | yes | - | Rashmi |
+| **webapp**      | main       | ReactJS  | -              | yes         |    Rithika                 | yes       | not yet integrated | yes | - | Rashmi |
+|                 | dev        | ReactJS  | -              | yes         |    Rithika                 | yes       | not yet integrated | yes | - | Rashmi |
+|                 | test       | ReactJS  | -              | yes         |   Rithika                  | yes       | not yet integrated | yes | - | Rashmi |
 | **mobileapp**   | main       | React Native | not yet completed | In Progress | Nolan | - | - | not yet completed | - | - |
 |                 | dev        | React Native | not yet completed | In Progress | Nolan | - | - | not yet completed | - | - |
 |                 | test       | React Native | not yet completed | In Progress | Nolan | - | - | not yet completed | - | - |
@@ -14,9 +14,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **ai**          | main       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | dev        | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | test       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
-| **ml**          | main       | Python   | -              | no          |      Uzair               | -         | -         | not yet completed | - | - |
-|                 | dev        | Python   | -              | no          |     Uzair                | -         | -         | not yet completed | - | - |
-|                 | test       | Python   | -              | no          |      Uzair               | -         | -         | not yet completed | - | - |
+| **ml**          | main       | Python   | -              | no          |      Uzair, Parth               | -         | -         | not yet completed | - | - |
+|                 | dev        | Python   | -              | no          |     Uzair, Parth                | -         | -         | not yet completed | - | - |
+|                 | test       | Python   | -              | no          |      Uzair, Parth               | -         | -         | not yet completed | - | - |
 | **request**     | main       | Java     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | dev        | Java     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | test       | Java     | -              | yes         |                     | -         | -         | -             | - | - |
