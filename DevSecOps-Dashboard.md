@@ -8,9 +8,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **mobileapp**   | main       | React Native | not yet completed | In Progress | Nolan | - | - | not yet completed | - | - |
 |                 | dev        | React Native | not yet completed | In Progress | Nolan | - | - | not yet completed | - | - |
 |                 | test       | React Native | not yet completed | In Progress | Nolan | - | - | not yet completed | - | - |
-| **volunteer**   | main       | Java     | Yes              |-        |  Sathwik                   | -         | -         | -             | - | Arjun |
-|                 | dev        | Java     | Yes             | -         |   Sathwik                  | -         | -         | -             | - | Arjun |
-|                 | test       | Java     | Yes             | -         |   Sathwik                  | -         | -         | -             | - | Arjun |
+| **volunteer**   | main       | Java     | -              | Yes      |  Sathwik                   | -         | -         | -             | - | Arjun |
+|                 | dev        | Java     | -             | Yes      |   Sathwik                  | -         | -         | -             | - | Arjun |
+|                 | test       | Java     | -             | Yes      |   Sathwik                  | -         | -         | -             | - | Arjun |
 | **ai**          | main       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | dev        | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | test       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
