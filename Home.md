@@ -33,17 +33,18 @@ Once you’ve finished the beginner task, think about:
 Then, check our open issues here:  
  [DevSecOps Open Issues](https://github.com/saayam-for-all/devsecops/issues)  
 
+Please note: Specifically check out the To-Do and Backlog section of our [Kanban Board](https://github.com/orgs/saayam-for-all/projects/7/views/12?filterQuery=repo%3Asaayam-for-all%2Fdevsecops) to identify the issues we are prioritizing. They will be P0 or P1 issues (again marked on the task itself).
 ---
 
 ## 👥 Step 3: Connect With the Team  
 
-- If an issue is **already assigned**, reach out to the member(s) working on it to coordinate.  
+- If an issue is **already assigned**, reach out to the member(s) working on it to coordinate. It's likely that if no progress updates are being seen on the GitHub comments for more than 3 weeks the volunteer might be unavailable and you can still work on the same task. 
 - If an issue is **unassigned**, feel free to take it up after letting the Project Managers (PjMs) or Product Managers (PMs) know.  
 - If you’re **not sure which issue** to start with, contact the PjMs/PMs and share:  
   - Technologies you’ve worked with before, or  
   - Technologies you’re interested in learning.  
-
 They’ll help align you with the right issue.  
+- As a DevSecOps team member, you will also help other teams with possible build support/security issues if something goes wrong due to a non-dev reason. You must thus be aligned with a particular repository at all times. Please check our [DevSecOps Dashboard](https://github.com/saayam-for-all/devsecops/wiki/DevSecOps-Dashboard) to know it's current status and where availability is needed.
 
 ---
 
