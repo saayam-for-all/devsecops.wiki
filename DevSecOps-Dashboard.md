@@ -14,9 +14,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **ai**          | main       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | dev        | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | test       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
-| **ml**          | main       | Python   | -              | no          |      Uzair, Parth               | -         | -         | not yet completed | - | - |
-|                 | dev        | Python   | -              | no          |     Uzair, Parth                | -         | -         | not yet completed | - | - |
-|                 | test       | Python   | -              | no          |      Uzair, Parth               | -         | -         | not yet completed | - | - |
+| **ml**          | main       | Python   | -              | no          |      Uzair               | -         | -         | not yet completed | - | - |
+|                 | dev        | Python   | -              | no          |     Uzair                | -         | -         | not yet completed | - | - |
+|                 | test       | Python   | -              | no          |      Uzair              | -         | -         | not yet completed | - | - |
 | **_request_**     | main       | Java     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | dev        | Java     | -              | yes         |                     | -         | -         | -             | - | - |
 |                 | test       | Java     | -              | yes         |                     | -         | -         | -             | - | - |
@@ -32,6 +32,6 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **Data Analytics**     | main       | Python     | -              | -        |                     | -         | -         | -             | - | - |
 |                 | dev        | Python     | -              | -        |                     | -         | -         | -             | - | - |
 |                 | test       | Python     | -              | -         |                     | -         | -         | -             | - | - |
-| **_Communication_**     | main       | Python     | -              | -         |                     | -         | -         | -             | - | - |
-|                 | dev        | Python     | -              | -       |                     | -         | -         | -             | - | - |
-|                 | test       | Python     | -              | -       |                     | -         | -         | -             | - | - |
+| **_Communication_**     | main       | Python     | -              | -         |   Parth                   | -         | -         | -             | - | - |
+|                 | dev        | Python     | -              | -       |     Parth                 | -         | -         | -             | - | - |
+|                 | test       | Python     | -              | -       |    Parth                  | -         | -         | -             | - | - |
