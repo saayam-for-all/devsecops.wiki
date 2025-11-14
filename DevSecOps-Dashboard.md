@@ -8,9 +8,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **mobileapp**   | main       | React Native | not yet completed | In Progress | Nolan | - | - | not yet completed | - | - |
 |                 | dev        | React Native | not yet completed | In Progress | Nolan | - | - | not yet completed | - | - |
 |                 | test       | React Native | not yet completed | In Progress | Nolan | - | - | not yet completed | - | - |
-| **_volunteer_**   | main       | Java     | -              | Yes      |  Sathwik                   | -         | -         | -             | - | Arjun |
-|                 | dev        | Java     | -             | Yes      |   Sathwik                  | -         | -         | -             | - | Arjun |
-|                 | test       | Java     | -             | Yes      |   Sathwik                  | -         | -         | -             | - | Arjun |
+| **_volunteer_**   | main       | Java     | -              | Yes      |  Sathwik, Anmol                   | -         | -         | -             | - | Arjun |
+|                 | dev        | Java     | -             | Yes      |   Sathwik, Anmol                  | -         | -         | -             | - | Arjun |
+|                 | test       | Java     | -             | Yes      |   Sathwik, Anmol                  | -         | -         | -             | - | Arjun |
 | **ai**          | main       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | dev        | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
 |                 | test       | Python   | -              | yes         |                     | -         | -         | not yet completed | - | Divya |
@@ -23,15 +23,15 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **spatial**     | main       |  Python        | -              | No         |                     | No       | not yet integrated | No | - | - |
 |                 | dev        |  Python        | -              | No           |                     | No        | not yet integrated | -   | - | - |
 |                 | test       |  Python        | -              | No           |                     | No         | not yet integrated | -   | - | - |
-| **_database_**     | main       |  SQL       | -              | -         |                     | No       | not yet integrated | - | - | - |
-|                 | dev        |  SQL      | -              | -           |                     | No        | not yet integrated | -   | - | - |
-|                 | test       |  SQL     | -              | -           |                     | No         | not yet integrated | -   | - | - |
-| **Data Engineering**     | main       | -     | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | dev        | -     | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | test       | -     | -              | yes         |                     | -         | -         | -             | - | - |
-| **Data Analytics**     | main       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | dev        | Python     | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | test       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
-| **_Communication_**     | main       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | dev        | Python     | -              | yes         |                     | -         | -         | -             | - | - |
-|                 | test       | Python     | -              | yes         |                     | -         | -         | -             | - | - |
+| **_database_**     | main       |  SQL       | -              | In Progress         |     Harshali, Ashirwad, Kritika                | No       | not yet integrated | - | - | - |
+|                 | dev        |  SQL      | -              | In Progress           |   Harshali, Ashirwad, Kritika                  | No        | not yet integrated | -   | - | - |
+|                 | test       |  SQL     | -              | In Progress           |   Harshali, Ashirwad, Kritika                  | No         | not yet integrated | -   | - | - |
+| **Data Engineering**     | main       | -     | -              | -      |                     | -         | -         | -             | - | - |
+|                 | dev        | -     | -              | -         |                     | -         | -         | -             | - | - |
+|                 | test       | -     | -              | -        |                     | -         | -         | -             | - | - |
+| **Data Analytics**     | main       | Python     | -              | -        |                     | -         | -         | -             | - | - |
+|                 | dev        | Python     | -              | -        |                     | -         | -         | -             | - | - |
+|                 | test       | Python     | -              | -         |                     | -         | -         | -             | - | - |
+| **_Communication_**     | main       | Python     | -              | -         |                     | -         | -         | -             | - | - |
+|                 | dev        | Python     | -              | -       |                     | -         | -         | -             | - | - |
+|                 | test       | Python     | -              | -       |                     | -         | -         | -             | - | - |
