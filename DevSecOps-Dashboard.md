@@ -2,9 +2,9 @@
 _Please do not edit/change structure before reaching out to the DevSecOps team_
 | Repository Name | Branch Name | Codebase | Issues Pending | Build Status | DevOps Members | QA Support | SonarQube | Code Coverage | Additional Requirements | Team level POC |
 |-----------------|------------|----------|----------------|-------------|---------------------|-----------|-----------|---------------|------------------------|----------------|
-| **_webapp_**      | main       | ReactJS  | -              | yes         |    Rithika, Atharva, Karthik                 | yes       | not yet integrated | yes | - | Rashmi |
-|                 | dev        | ReactJS  | -              | yes         |    Rithika, Atharva, Karthik                 | yes       | not yet integrated | yes | - | Rashmi |
-|                 | test       | ReactJS  | -              | yes         |   Rithika, Atharva, Karthik                  | yes       | not yet integrated | yes | - | Rashmi |
+| **_webapp_**      | main       | ReactJS  | -              | yes         |    Rithika Gade/ Atharva Thoke/ Karthik Edhala                 | yes       | not yet integrated | yes | - | Rashmi |
+|                 | dev        | ReactJS  | -              | yes         |   Rithika Gade/ Atharva Thoke/ Karthik Edhala                  | yes       | not yet integrated | yes | - | Rashmi |
+|                 | test       | ReactJS  | -              | yes         |   Rithika Gade/ Atharva Thoke/ Karthik Edhala                 | yes       | not yet integrated | yes | - | Rashmi |
 | **mobileapp**   | main       | React Native | not yet completed | In Progress | Nolan, Hrishikesh, Pratibha | - | - | not yet completed | - | - |
 |                 | dev        | React Native | not yet completed | In Progress | Nolan, Hrishikesh, Pratibha, | - | - | not yet completed | - | - |
 |                 | test       | React Native | not yet completed | In Progress | Nolan, Hrishikesh, Pratibha | - | - | not yet completed | - | - |
