@@ -49,7 +49,7 @@ Sharanya Gowda, Parth Deshmukh, Kritika Goyal, Rohit Ganesh, Vivek Mekala, Souja
 - **Sharanya to update architecture diagram to show database instances working as pairs.**
 - **Sharanya to update dashboard with complete first and last names of team members.**
 - **Sharanya to clean up and remove people who aren’t associated anymore with Saayam.**
-- **New insights on how many issues are coming up every week.**
+- **Post questions in DevSecTasks channel following proper communication protocols.**
 
 </details>
 
