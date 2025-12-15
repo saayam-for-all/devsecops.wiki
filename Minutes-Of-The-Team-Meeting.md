@@ -17,6 +17,41 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
+<details>
+<summary>Meeting - 12/11/2025</summary>
+
+**Date & Time:** December 11, 2025 – 4:00 PM PT  
+
+**Attendees:**  
+Sharanya Gowda, Parth Deshmukh, Kritika Goyal, Rohit Ganesh, Vivek Mekala, Soujanya Bharadwaj
+
+---
+
+### **Topics Discussed**
+
+- **Repository Integration Issues.**  
+
+- **Branching Workflow.**  
+
+- **CI/CD Pipeline Requirements**  
+
+- **Technical Implementation**  
+
+- **Database Architecture**  
+ 
+---
+
+### **Action Items**
+
+- **Push changes to the DevOps repository.**  
+- **Modify YAML script to work with test, dev, and main branches.**
+- **Implement complete CI/CD pipeline with the four required steps.**
+- **Sharanya to update architecture diagram to show database instances working as pairs.**
+- **Sharanya to update dashboard with complete first and last names of team members.**
+- **Sharanya to clean up and remove people who aren’t associated anymore with Saayam.**
+- **New insights on how many issues are coming up every week.**
+
+</details>
 
 <details>
 <summary>Meeting - 09/18/2025</summary>
