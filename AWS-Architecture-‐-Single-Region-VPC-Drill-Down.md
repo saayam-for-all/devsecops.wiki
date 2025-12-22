@@ -40,8 +40,9 @@ Note: For Private subnets to successfully connect with s3 or internet, make sure
 ![AWS diag](https://github.com/saayam-for-all/devops/blob/narang_aws_architecture_docs/Docs/Saayam_AWS_Self_Managed.png)
 <!--![AWS_architecture drawio png drawio](https://github.com/user-attachments/assets/dbff9a14-92c9-40e5-be2d-18ed9ae71288)-->
 
+![ci_cd-Page-2](https://github.com/user-attachments/assets/3dacdb38-b44f-4eb2-9b7e-8b060ee22328)
 
-<img width="831" height="661" alt="Archtectural_diagram_with_both_regions drawio" src="https://github.com/user-attachments/assets/c55475b2-3814-4eb1-83b6-024daffc7645" />
+
 
 
 # Why this diagram helpful
