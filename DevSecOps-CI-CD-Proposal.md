@@ -1,5 +1,6 @@
 ### Following is the proposed flow for our CI/CD using Github Actions.
-![ci_cd (1)](https://github.com/user-attachments/assets/8d76ac60-01d6-423a-9ca5-57bfc98d6cd8)
+![CICD](https://github.com/user-attachments/assets/1f7a04fb-cc49-4e97-90e3-8e557b3ad6af)
+
 
 
 ### Webapp Repo CI/CD Pipelines with 
