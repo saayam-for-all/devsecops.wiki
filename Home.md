@@ -9,12 +9,12 @@ This page is here to answer common questions new members have and guide you thro
 
 Before contributing, every new member needs to **set up and understand the existing system architecture**.  
 Follow these links **in order**:  
-
+1. Assign yourself to the [Getting Started](https://github.com/saayam-for-all/devsecops/issues/84) task for tracking purposes (such as timesheets).
 1. [New Volunteer Onboarding](https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding) *(starting point)*  
-2. [Project Documentation](https://github.com/saayam-for-all/docs/wiki) *(what the project is trying to achieve)*  
-3. [System Architecture](https://github.com/saayam-for-all/docs/wiki/Architecture) *(overall architecture)*  
-4. [DevSecOps CI/CD Proposal](https://github.com/saayam-for-all/devsecops/wiki/DevSecOps-CI-CD-Proposal) *(DevSecOps branch-specific architecture)*  
-5. [AWS Access Request Form](https://forms.gle/Mg8J3fSvA7AAHVxq5) *(get access to our AWS instances)*  
+1. [Project Documentation](https://github.com/saayam-for-all/docs/wiki) *(what the project is trying to achieve)*  
+1. [System Architecture](https://github.com/saayam-for-all/docs/wiki/Architecture) *(overall architecture)*  
+1. [DevSecOps CI/CD Proposal](https://github.com/saayam-for-all/devsecops/wiki/DevSecOps-CI-CD-Proposal) *(DevSecOps branch-specific architecture)*  
+1. [AWS Access Request Form](https://forms.gle/Mg8J3fSvA7AAHVxq5) *(get access to our AWS instances)*  
 
 ✅ After going through these, you should understand:  
 - The **overall project goals**  
