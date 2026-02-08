@@ -17,6 +17,69 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
+<details>
+<summary>Meeting – 01/29/2026</summary>
+
+# Date: 01/29/2026  
+
+# Meeting Lead: Sharanya Gowda  
+# Meeting Type: Weekly PM Sync  
+
+## Attendees
+- Sharanya Gowda  
+- Akshata Botre
+- Abheek Rawal
+- Soujanya Bharadwaj
+- Junaid  
+- Salman  
+- Srinidhi Acharya  
+- Revanth Karanth  
+- Nanditha  
+- Ritika  
+- Lief G
+
+## Meeting Overview
+The meeting focused on onboarding updates, security and DevSecOps initiatives, CI/CD task assignments, access-related dependencies, and follow-ups on pending task ownership.
+
+## Individual Updates & Action Items
+
+- **Junaid**
+  - Update: Rejoined the team and is willing to work with new contributors.
+
+- **Salman**
+  - Update: New joiner working with the Security team.
+  - Action: Collaborating with Krishna on **Issue #70 – Automate SonarQube Integration for the AI repository**.
+
+- **Srinidhi Acharya**
+  - Issue: AWS access has not yet been provided.
+  - Action: Follow-up required to grant AWS access.
+
+- **Revanth Karanth**
+  - Update:  
+    - Assigned **Issue #5 – CI/CD pipeline for API repository**.  
+    - Supporting CI/CD communication-related tasks.  
+    - Coordinating with Parth on Zoom functionality support.
+
+- **Nanditha**
+  - Update: Worked with Varun Prakash.
+  - Action: New task needs to be assigned.
+
+- **Ritika**
+  - Update: Has not yet reached out.
+  - Action: New task needs to be assigned.
+
+- **Lief Gaebler**
+  - Update: Self-assigned a GitHub issue for tracking purposes.
+  - Note: This issue is marked as *Task* and *Good First Issue* and should remain in **To Do** status. Contributors should remove their name upon completion. Refer to the DevSecOps Wiki for onboarding instructions.
+
+## Next Steps
+- Provide AWS access to Srinidhi Acharya.
+- Assign tasks to Nanditha and Ritika.
+- Track progress on Issue #70 (Security) and Issue #5 (CI/CD).
+- Continue onboarding and task tracking using the DevSecOps Wiki.
+
+</details>
+
 
 <details>
 <summary>Meeting – 01/22/2026</summary>
