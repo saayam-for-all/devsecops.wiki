@@ -67,9 +67,6 @@ The meeting focused on team participation, onboarding of new members, CI/CD prog
 
 </details>
 
----
-
-
 <details>
 <summary>Meeting - 12/11/2025</summary>
 
