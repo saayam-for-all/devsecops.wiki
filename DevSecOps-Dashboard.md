@@ -5,9 +5,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **_webapp_**      | main       | ReactJS  | -              | yes         |    Rithika Gade/ Karthik Edhala                 | yes       | not yet integrated | yes | - | Rashmi |
 |                 | dev        | ReactJS  | -              | yes         |   Rithika Gade/ Karthik Edhala                  | yes       | not yet integrated | yes | - | Rashmi |
 |                 | test       | ReactJS  | -              | yes         |   Rithika Gade/ Karthik Edhala                 | yes       | not yet integrated | yes | - | Rashmi |
-| **mobileapp**   | main       | React Native | not yet completed | In Progress | Hrishikesh Pawar/ Pratibha Nekkanti | - | - | not yet completed | - | - |
-|                 | dev        | React Native | not yet completed | In Progress | Hrishikesh Pawar/ Pratibha Nekkanti  | - | - | not yet completed | - | - |
-|                 | test       | React Native | not yet completed | In Progress | Hrishikesh Pawar/ Pratibha Nekkanti  | - | - | not yet completed | - | - |
+| **mobileapp**   | main       | React Native | not yet completed | In Progress | Pratibha Nekkanti | - | - | not yet completed | - | - |
+|                 | dev        | React Native | not yet completed | In Progress | Pratibha Nekkanti  | - | - | not yet completed | - | - |
+|                 | test       | React Native | not yet completed | In Progress | Pratibha Nekkanti  | - | - | not yet completed | - | - |
 | **_volunteer_**   | main       | Java     | -              | Yes      |  Sathwik Reddy Bojja   / Vivek Mekala               | -         | In Progress       | -             | - | Arjun |
 |                 | dev        | Java     | -             | Yes      |   Sathwik Reddy Bojja    / Vivek Mekala                | -         | In Progress       | -             | - | Arjun |
 |                 | test       | Java     | -             | Yes      |   Sathwik Reddy Bojja  / Vivek Mekala                  | -         | In Progress        | -             | - | Arjun |
