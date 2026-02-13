@@ -20,12 +20,12 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **_request_**     | main       | Java     | -              | yes         |  Sathya Gundla/ Mythri Gowda                | -         | -         | -             | - | - |
 |                 | dev        | Java     | -              | yes         |    Sathya Gundla/ Mythri Gowda                 | -         | -         | -             | - | - |
 |                 | test       | Java     | -              | yes         |    Sathya Gundla/ Mythri Gowda                 | -         | -         | -             | - | - |
-| **spatial**     | main       |  Python        | -              | No         |   Harshali Gaikwad/ Nandhini/ Abdul Afridi Shaik                 | No       | not yet integrated | No | - | - |
-|                 | dev        |  Python        | -              | No           |  Harshali Gaikwad/ Nandhini/ Abdul Afridi Shaik                     | No        | not yet integrated | -   | - | - |
-|                 | test       |  Python        | -              | No           |   Harshali Gaikwad/ Nandhini/ Abdul Afridi Shaik                    | No         | not yet integrated | -   | - | - |
-| **_database_**     | main       |  SQL       | -              | In Progress         |     Harshali Gaikwad/ Ashirwad Srivastava/ Kritika Goyal               | No       | not yet integrated | - | - | - |
-|                 | dev        |  SQL      | -              | In Progress           |   Harshali Gaikwad/ Ashirwad Srivastava/ Kritika Goyal                 | No        | not yet integrated | -   | - | - |
-|                 | test       |  SQL     | -              | In Progress           |   Harshali Gaikwad/ Ashirwad Srivastava/ Kritika Goyal                  | No         | not yet integrated | -   | - | - |
+| **spatial**     | main       |  Python        | -              | No         |   Nandhini/ Abdul Afridi Shaik                 | No       | not yet integrated | No | - | - |
+|                 | dev        |  Python        | -              | No           |  Nandhini/ Abdul Afridi Shaik                     | No        | not yet integrated | -   | - | - |
+|                 | test       |  Python        | -              | No           |   Nandhini/ Abdul Afridi Shaik                    | No         | not yet integrated | -   | - | - |
+| **_database_**     | main       |  SQL       | -              | In Progress         |     Ashirwad Srivastava/ Kritika Goyal               | No       | not yet integrated | - | - | - |
+|                 | dev        |  SQL      | -              | In Progress           |   Ashirwad Srivastava/ Kritika Goyal                 | No        | not yet integrated | -   | - | - |
+|                 | test       |  SQL     | -              | In Progress           |   Ashirwad Srivastava/ Kritika Goyal                  | No         | not yet integrated | -   | - | - |
 | **Data Engineering**     | main       | -     | -              | -      |   Harsh Sankhala/ Dheeraj Sandadi/ Loel Maansi                  | -         | -         | -             | - | - |
 |                 | dev        | -     | -              | -         |   Harsh Sankhala/ Dheeraj Sandadi/ Loel Maansi                   | -         | -         | -             | - | - |
 |                 | test       | -     | -              | -        |   Harsh Sankhal/ Dheeraj Sandadi/ Loel Maansi                   | -         | -         | -             | - | - |
