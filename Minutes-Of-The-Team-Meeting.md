@@ -77,7 +77,6 @@ The meeting focused on DevSecOps progress updates, CI/CD pipeline work, reposito
 
 </details>
 
----
 <details>
 <summary>Meeting – 01/29/2026</summary>
 
