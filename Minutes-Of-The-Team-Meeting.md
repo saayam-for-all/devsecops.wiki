@@ -18,6 +18,67 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 <details>
+<summary>Meeting – 02/19/2026</summary>
+
+# Date: 02/19/2026  
+
+# Meeting Lead: Sharanya Gowda  
+# Meeting Type: Weekly PM Sync  
+
+## Attendees
+- Sharanya Gowda  
+- Abheek  
+- Soujanya  
+- Salman  
+- Lief Gaebler  
+- Revanth Karanth  
+- Venkata  
+- Vijay  
+- Rithika  
+
+## Meeting Overview
+The meeting focused on DevSecOps progress updates, CI/CD pipeline work, repository protection initiatives, onboarding of new members, and access-related requirements.
+
+## Individual Updates & Action Items
+
+- **Salman**
+  - Update: Working on the AI repository; task is almost complete.
+  - Next Step: Will begin work on the Communications repository.
+
+- **Lief Gaebler**
+  - Update: Working on implementing branch protection across repositories where it is currently not enabled.
+  - Priority: Ensure consistent protection rules across all repos.
+
+- **Revanth Karanth**
+  - Update: Working on the CI/CD pipeline.
+  - Status: Code is in place.
+  - Action: Needs to coordinate with the relevant API repository owners for further integration and validation.
+
+- **Venkata**
+  - Update: Joined last week.
+  - Action: Needs to be assigned a task.
+  - Action: Must fill the access request form (likely requires AWS access).
+
+- **Vijay**
+  - Update: First day in the team.
+  - Action: Requires GitHub access.
+  - Action: Needs to complete the access request form.
+
+- **Rithika**
+  - Update: Assigned to **Issue #58 – Onboarding DevSecOps volunteers**.
+  - Status: Task in progress.
+
+## Next Steps
+- Complete AI repository work and begin Communications repo updates.
+- Continue enforcing branch protection across all repositories.
+- Coordinate API repo integration for CI/CD pipeline.
+- Ensure new joiners complete access forms and receive required permissions.
+- Track progress on Issue #58 (DevSecOps onboarding).
+
+</details>
+
+---
+<details>
 <summary>Meeting – 01/29/2026</summary>
 
 # Date: 01/29/2026  
