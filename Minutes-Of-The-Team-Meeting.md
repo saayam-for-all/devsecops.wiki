@@ -18,6 +18,72 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 <details>
+<summary>Meeting – 02/26/2026</summary>
+
+# Date: 02/26/2026  
+
+# Meeting Lead: Akshata Botre, Abheek Rawal
+# Meeting Type: Weekly PM Sync  
+
+## Attendees
+- Akshata Botre 
+- Abheek Rawal
+- Revanth Karanth  
+- Venkata  
+- Piyush Dongre  
+- Amritha  
+- Parth Deshmukh  
+- Vijay  
+- Emmanuel  
+
+## Meeting Overview
+The meeting focused on progress updates across API, CI/CD, and DevSecOps tasks, along with onboarding of new members and resolving access-related blockers impacting team contributions.
+
+## Individual Updates & Action Items
+
+- **Revanth Karanth**
+  - Update: Working on the API module.
+  - Issue: Unable to identify the product owner for the module.
+  - Action: Advised to connect with **Parth** for further coordination.
+
+- **Venkata**
+  - Update: Working on **Task #67**.
+  - Status: Currently working on connecting to the **SonarQube instance**.
+
+- **Piyush Dongre**
+  - Update: Working on the **Zoom functionality task**.
+  - Status: Backend implementation completed.
+  - Issue: Unable to integrate with the frontend yet.
+  - Action: Requires assistance to test the functionality locally.
+
+- **Amritha**
+  - Update: New joiner.
+  - Status: Received GitHub access today and will start exploring the repositories.
+
+- **Parth Deshmukh**
+  - Update: Working on the **CI/CD pipeline for the ML team**.
+  - Dependency: **Ganesh** can assist Piyush with the Zoom task but is unavailable this week.
+  - Issue: Assigned to the Communications team as well, but there is currently **no repository available**, so CI/CD setup cannot proceed.
+
+- **Vijay**
+  - Update: Assigned to work on **Access Control and Identity Management**.
+  - Issue: Unable to configure the environment due to lack of **AWS team access**.
+
+- **Emmanuel**
+  - Issue: Does not yet have access to required systems and cannot contribute to tasks.
+  - Update: Access request form was submitted earlier but permissions have not been granted yet.
+
+## Next Steps
+- Identify the correct product owner for the API module and coordinate through Parth.
+- Assist Piyush with frontend integration and local testing for Zoom functionality.
+- Ensure new joiners explore repositories and receive initial tasks.
+- Resolve pending AWS and system access issues for Vijay and Emmanuel.
+- Continue progress on CI/CD pipeline implementation for the ML team.
+
+</details>
+
+
+<details>
 <summary>Meeting – 02/19/2026</summary>
 
 # Date: 02/19/2026  
