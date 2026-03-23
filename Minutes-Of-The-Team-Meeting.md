@@ -18,6 +18,65 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 <details>
+<summary>Meeting – 03/05/2026</summary>
+
+# Date: 03/05/2026 
+
+# Meeting Lead: Shoujanya Bharadwaj 
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+The meeting focused on onboarding progress, AWS and infrastructure access issues, task dependencies, and CI/CD pipeline updates. Key challenges included access bottlenecks, communication gaps, and task coordination delays.
+
+## Key Updates & Action Items
+
+### Onboarding and Documentation
+- Documentation for onboarding new members is in progress, led by Leaf (as confirmed by Parth Deshmukh).
+- Objective is to consolidate existing work and streamline onboarding for new joiners.
+- No defined completion timeline yet.
+- Emmanuel received Git access and is reviewing tasks; assignments will follow completion of beginner tasks.
+- Amrita has started beginner tasks and submitted AWS access requests; currently awaiting approval.
+- Communication gaps identified in supporting new members (e.g., Mythri).
+- Action: Soujanya to improve responsiveness and assign support resources.
+
+### AWS and Infrastructure Access Issues
+- Mythri is blocked on CloudWatch dashboard work due to missing SNS permissions after password reset.
+  - Action: Soujanya to follow up with Divya and relevant team members.
+- Venkata (Task #67) facing EC2 connectivity issues due to lack of contact with key team members.
+  - Action: Soujanya to notify Sivakumar and Nandini via task comments.
+- AWS access delays impacting beginners like Amrita.
+  - Action: Streamline access approval process.
+
+### Task Dependencies and Collaboration
+- Revanth’s API deployment task is blocked due to missing frontend support and package.json.
+  - Action: Join frontend WhatsApp group and escalate to Rashmi if no response in 24 hours.
+- Mythri’s load testing task (Locust) is stalled due to lack of guidance.
+  - Action: Assign a collaborator to assist.
+- Lakshmi (Task #46 - DAST scanning) requires support.
+  - Action: Connected with Mohammad Nadeem for collaboration.
+
+### CI/CD Pipeline Development
+- Arjun is working on standardizing CI/CD pipelines using a reference repository.
+- Current progress for DevSecOps CI/CD setup is unclear.
+  - Action: Soujanya to follow up with Arjun for updates.
+- New members will be assigned CI/CD tasks after completing beginner-level onboarding.
+
+### Task Progress and Team Updates
+- DAST scanning implementation is ~20–25% complete (update from Mohammad Nadeem).
+- Piyush Dongre is resigning; last working day is this Friday.
+  - Action: Complete documentation and handover of responsibilities.
+
+## Next Steps
+- Complete onboarding documentation.
+- Resolve AWS and infrastructure access issues urgently.
+- Improve communication and support for new members.
+- Ensure proper task ownership and collaboration across teams.
+- Track CI/CD pipeline progress and align resources.
+- Manage task redistribution due to team member transition.
+
+</details>
+
+<details>
 <summary>Meeting – 02/26/2026</summary>
 
 # Date: 02/26/2026  
@@ -81,7 +140,6 @@ The meeting focused on progress updates across API, CI/CD, and DevSecOps tasks, 
 - Continue progress on CI/CD pipeline implementation for the ML team.
 
 </details>
-
 
 <details>
 <summary>Meeting – 02/19/2026</summary>
