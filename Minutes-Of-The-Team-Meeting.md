@@ -18,6 +18,50 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 <details>
+<summary>Meeting – 03/12/2026</summary>
+
+# Date: 03/12/2026  
+
+# Meeting Lead: Abheek Rawal, Shoujanya Bharadwaj
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+The meeting focused on ongoing task progress, access issues, and dependency-related blockers across team members.
+
+## Key Updates & Action Items
+
+- **Emmanuel**
+  - Update: Able to log in to GitHub.
+  - Issue: Needs guidance to understand and update YAML files.
+  - Issue: Unable to log in to AWS; access still pending.
+  - Action: Provide support on YAML understanding and follow up on AWS access.
+
+- **Revanth**
+  - Issue: No response from frontend team regarding dependency.
+  - Update: Rashmi was expected to assist but has not responded yet.
+  - Action: Follow up again in the group and escalate if needed.
+
+- **Venkata (Task #67)**
+  - Issue: No response from Nandini Umesh and Shivkumar Cheni regarding AWS issue.
+  - Action: Follow up again and ensure connectivity issue is resolved.
+
+- **Lakshmi (Task #46)**
+  - Update: Currently working on the task.
+  - Issue: Requires support to proceed.
+  - Action: Reach out to Mohammad Nadeem for assistance.
+
+- **Ritika (Task #58)**
+  - Update: Task assigned and currently in progress.
+
+## Next Steps
+- Resolve AWS access issues for Emmanuel and Venkata.
+- Ensure timely responses from dependent teams (frontend, AWS support).
+- Provide technical guidance for YAML and task execution.
+- Encourage proactive follow-ups to avoid blockers.
+
+</details>
+
+<details>
 <summary>Meeting – 03/05/2026</summary>
 
 # Date: 03/05/2026 
