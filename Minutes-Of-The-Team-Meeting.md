@@ -18,6 +18,47 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 <details>
+<summary>Meeting – 04/02/2026</summary>
+
+# Date: 04/02/2026  
+# Meeting Lead: Shoujanya Bharadwaj, Abheek Rawal, Akshata Botre  
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+This meeting focused on reviewing newly assigned tasks, addressing blockers, and clarifying next steps for team members.
+
+## Key Updates & Action Items
+
+### **Venkata**
+- **New Task Assigned:** Task **#50** – SonarQube-related work.
+- **Ongoing Task:** Task **#67** – Still in progress.
+- Action: Continue work on Task #67 while initiating Task #50 as capacity allows.
+
+### **Revanth**
+- **Task #91** – Created 2 days ago.
+- Update: Currently reviewing and planning the next steps.
+- Action: Proceed with Task #91 and communicate dependencies early.
+
+### **Amritha**
+- **New Task Assigned:** Task **#75**.
+- Issue: Unable to contact teammates for support.
+- Recommendation: She may take **Task #77** as an alternative if communication blocks persist.
+- Action: **Remove herself from Task #80** to avoid over-allocation.
+
+### **Emmanuel**
+- Update: Ready for task assignment.
+- Action: **Assign a task to himself** from the beginner-friendly backlog and begin progress.
+
+## Next Steps
+- Ensure Amritha’s communication issues are resolved or assign her Task #77 as backup.
+- Follow up with Venkata on progress across Tasks #50 and #67.
+- Verify Revanth’s progress on Task #91.
+- Confirm Emmanuel has assigned himself a suitable task.
+- Maintain clear communication channels to avoid delays.
+
+</details>
+
+<details>
 <summary>Meeting – 03/12/2026</summary>
 
 # Date: 03/12/2026  
