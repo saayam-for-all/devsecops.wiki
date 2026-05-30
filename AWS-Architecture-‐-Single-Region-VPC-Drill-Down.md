@@ -48,4 +48,6 @@ Note: For Private subnets to successfully connect with s3 or internet, make sure
 # Why this diagram helpful
 
 <img width="784" height="323" alt="image" src="https://github.com/user-attachments/assets/dbb42c02-dece-4628-9f77-6ebd9772eab4" />
+<img width="1031" height="1071" alt="Archtectural_diagram_with_3instances" src="https://github.com/user-attachments/assets/e281c2ca-2489-491d-981d-0967914ad692" />
+
 
