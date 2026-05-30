@@ -38,16 +38,12 @@ Note: For Private subnets to successfully connect with s3 or internet, make sure
 
 ## Higher Level Architecture Diagram
 ![AWS diag](https://github.com/saayam-for-all/devops/blob/narang_aws_architecture_docs/Docs/Saayam_AWS_Self_Managed.png)
-<!--![AWS_architecture drawio png drawio](https://github.com/user-attachments/assets/dbff9a14-92c9-40e5-be2d-18ed9ae71288)-->
 
-![ci_cd-Page-2](https://github.com/user-attachments/assets/3dacdb38-b44f-4eb2-9b7e-8b060ee22328)
-
-
-
+<img width="1031" height="1071" alt="Archtectural_diagram_with_3instances" src="https://github.com/user-attachments/assets/28406aa8-e585-402e-98ea-635a5e63a323" />
 
 # Why this diagram helpful
 
 <img width="784" height="323" alt="image" src="https://github.com/user-attachments/assets/dbb42c02-dece-4628-9f77-6ebd9772eab4" />
-<img width="1031" height="1071" alt="Archtectural_diagram_with_3instances" src="https://github.com/user-attachments/assets/e281c2ca-2489-491d-981d-0967914ad692" />
+
 
 
