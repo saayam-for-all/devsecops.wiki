@@ -8,9 +8,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **mobileapp**   | main       | React Native | not yet completed | In Progress | Pratibha Nekkanti | - | - | not yet completed | - | - |
 |                 | dev        | React Native | not yet completed | In Progress | Pratibha Nekkanti  | - | - | not yet completed | - | - |
 |                 | test       | React Native | not yet completed | In Progress | Pratibha Nekkanti  | - | - | not yet completed | - | - |
-| **_volunteer_**   | main       | Java     | -              | Yes      |  Sathwik Reddy Bojja   / Vivek Mekala               | -         | In Progress       | -             | - | Arjun |
-|                 | dev        | Java     | -             | Yes      |   Sathwik Reddy Bojja    / Vivek Mekala                | -         | In Progress       | -             | - | Arjun |
-|                 | test       | Java     | -             | Yes      |   Sathwik Reddy Bojja  / Vivek Mekala                  | -         | In Progress        | -             | - | Arjun |
+| **_volunteer_**   | main       | Java     | -              | Yes      |  Emmanuel Uwujare               | -         | In Progress       | -             | - | Arjun |
+|                 | dev        | Java     | -             | Yes      |   Emmanuel Uwujare                | -         | In Progress       | -             | - | Arjun |
+|                 | test       | Java     | -             | Yes      |   Emmanuel Uwujare                  | -         | In Progress        | -             | - | Arjun |
 | **ai**          | main       | Python   | -              | yes         |   Asmita Kolte/ Donald Mucharla               | -         | -         | not yet completed | - | Divya |
 |                 | dev        | Python   | -              | yes         |   Asmita Kolte/ Donald Mucharla                  | -         | -         | not yet completed | - | Divya |
 |                 | test       | Python   | -              | yes         |   Asmita Kolte/ Donald Mucharla                  | -         | -         | not yet completed | - | Divya |
