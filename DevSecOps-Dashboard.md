@@ -11,9 +11,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **_volunteer_**   | main       | Java     | -              | Yes      |  Emmanuel Uwujare               | -         | In Progress       | -             | - | Arjun |
 |                 | dev        | Java     | -             | Yes      |   Emmanuel Uwujare                | -         | In Progress       | -             | - | Arjun |
 |                 | test       | Java     | -             | Yes      |   Emmanuel Uwujare                  | -         | In Progress        | -             | - | Arjun |
-| **ai**          | main       | Python   | -              | yes         |   Asmita Kolte/ Donald Mucharla               | -         | -         | not yet completed | - | Divya |
-|                 | dev        | Python   | -              | yes         |   Asmita Kolte/ Donald Mucharla                  | -         | -         | not yet completed | - | Divya |
-|                 | test       | Python   | -              | yes         |   Asmita Kolte/ Donald Mucharla                  | -         | -         | not yet completed | - | Divya |
+| **ai**          | main       | Python   | -              | yes         |   Mrunal Kapture/ Dhara Deshpande               | -         | -         | not yet completed | - | Divya |
+|                 | dev        | Python   | -              | yes         |   Mrunal Kapture/ Dhara Deshpande                   | -         | -         | not yet completed | - | Divya |
+|                 | test       | Python   | -              | yes         |   Mrunal Kapture/ Dhara Deshpande                   | -         | -         | not yet completed | - | Divya |
 | **ml**          | main       | Python   | -              | no          |      Uzair Syed/ Nadeem Mohammad             | -         | -         | not yet completed | - | - |
 |                 | dev        | Python   | -              | no          |     Uzair Syed/ Nadeem Mohammad               | -         | -         | not yet completed | - | - |
 |                 | test       | Python   | -              | no          |      Uzair Syed/ Nadeem Mohammad             | -         | -         | not yet completed | - | - |
