@@ -16,6 +16,72 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
+```markdown
+<details>
+<summary>Meeting – 08/13/2026</summary>
+
+# Date: 08/13/2026  
+# Meeting Lead: Ashmitha Pandeti  
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+The meeting focused on CI/CD pipeline ownership, MVP task prioritization, current blockers, and ensuring active MVP issues have clear ownership and next steps.
+
+## Key Updates & Action Items
+
+### **Dhara**
+- Update: Reviewed the Join.me architecture and received AWS access.
+- Update: Connected with Emmanuel for onboarding.
+- Action: Collaborate with Mrunal on the AI repo CI/CD pipeline.
+- Action: Review Mrunal’s existing pipeline work and coordinate with him before making additional changes.
+
+### **Mrunal**
+- Update: AI repo CI/CD pipeline is largely complete.
+- Update: PR is currently under review.
+- Blocker: Waiting for Emmanuel’s code review.
+- Action: Continue collaborating with Dhara on the AI repo pipeline.
+
+### **Pooja**
+- **Issue #78:** Completed two sub-tasks.
+- Update: Completed repository structure workflow improvement and issue analysis.
+
+### **Venkat**
+- **Task #79:** Reviewed the existing repository and documentation.
+- Issue: No predefined issue template was identified.
+- Action: Work on structuring the required workflow fields.
+- Action: Task #79 to be formally assigned to Venkat in GitHub.
+
+### **Revanth**
+- **Task #48:** Waiting for Netlify access.
+- Blocker: Pending response from the web app team.
+- Action: Join the web app WhatsApp group and post the access request.
+- Action: Escalate to Ashmitha if there is no response within 1–2 days.
+
+### **Emmanuel**
+- Update: Received AWS secret/access key required for the S3 JAR archive.
+- Update: Volunteer pipeline work is still in progress.
+- Action: Review Mrunal’s AI repo pipeline PR by Saturday/Sunday.
+- Action: Add Dhara and Mrunal to the AI repository.
+
+## Decisions Made
+- Dhara and Mrunal will jointly work on the AI repo CI/CD pipeline.
+- Mrunal will be added as a co-assignee to Dhara’s existing ticket instead of creating a duplicate.
+- A few team members will continue CI/CD pipeline work while others focus on active MVP tasks.
+- New team members can take up a repository CI/CD pipeline as an onboarding task.
+
+## Next Steps
+- All team members to review the **MVP-labeled issues** and confirm which issues are active.
+- Team members with bandwidth to pick up **1–2 active MVP issues**.
+- Update the **MVP Tasks sheet** with engineer name, task number, GitHub issue link, active/inactive status, and blockers.
+- Ashmitha to re-share the MVP tracker in the WhatsApp group.
+- Ashmitha to assign **Task #79** to Venkat in GitHub.
+- Emmanuel to complete Mrunal’s PR review by Saturday/Sunday.
+- Revanth to escalate the Netlify access blocker if no response is received within 1–2 days.
+- Keep the tracker updated weekly before each standup call.
+- Target completion dates can be finalized after task ownership and scope are confirmed.
+
+</details>
+```
 
 <details>
 <summary>Meeting – 04/02/2026</summary>
