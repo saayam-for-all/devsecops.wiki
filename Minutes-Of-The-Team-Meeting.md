@@ -17,6 +17,92 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 ```markdown
+```markdown
+<details>
+<summary>Meeting – 08/24/2026</summary>
+
+# Date: 08/24/2026  
+# Meeting Lead: Ashmitha Pandeti  
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+The meeting focused on prioritizing CI/CD pipeline work, reviewing current task progress and blockers, onboarding new volunteers, and ensuring each repository has active contributors to prevent bottlenecks.
+
+## Key Outcomes
+- The team aligned on making **CI/CD pipelines the current top priority** over other MVP tasks.
+- Members working on paused integrations will move to available CI/CD pipeline work.
+- New volunteers are being onboarded and distributed across repositories based on current needs.
+- The team will work toward ensuring each active repository has an assigned contributor to avoid ownership gaps and delays.
+
+## Key Updates & Action Items
+
+### **Pooja**
+- Update: Successfully implemented SQL and PostgreSQL validation for the database repository CI/CD pipeline.
+- Update: **PR #254** is currently open for review.
+- Action: Follow up on the PR review and address any feedback.
+
+### **Dhara**
+- Update: Created an issue for the **Airpool CI/CD pipeline**.
+- Update: Coordinating with Mrunal on the required code changes.
+- Action: Continue working with Mrunal and progress the pipeline implementation.
+
+### **Emmanuel**
+- Update: Currently working on the volunteer repository.
+- Blocker: Automatic JAR file upload to S3 is failing, potentially due to incorrect token/secret keys.
+- Action: Troubleshoot the S3 upload issue.
+- Action: Review the AI repository once the volunteer repository issue is resolved.
+
+### **Asmita**
+- Update: Completed onboarding.
+- Update: Reviewed the architecture and available project documentation.
+- Action: Begin contributing to an available repository/task based on priority.
+
+### **Revanth**
+- **Issue #48:** Currently blocked.
+- Blocker: Required API list has not yet been received.
+- Action: Reach out to Rashmi Bilasker to obtain the API list and continue the task.
+
+### **Mrunal**
+- Update: SonarQube integration work is currently paused.
+- Action: Select a new MVP task, preferably CI/CD-related, while the SonarQube work remains on hold.
+
+### **Venkata**
+- Action: Pick up an available task from the MVP list.
+- Recommendation: Focus on the database repository or another CI/CD pipeline task based on current team capacity.
+
+## Decisions Made
+- **CI/CD pipelines** will take priority over other MVP work for the current cycle.
+- **SonarQube integration** is temporarily paused.
+- Members impacted by paused work should move to available CI/CD pipeline tasks.
+- Contributors will be distributed across repositories including:
+  - Mobile App
+  - Web App
+  - Email
+  - Requests
+  - Database
+  - Data Engineering
+  - Data Analytics
+  - Communication
+- The goal is to ensure active repositories have clear ownership and sufficient contributor coverage.
+
+## Blockers Requiring Action
+- **Revanth – Issue #48:** Waiting for the required API list.
+- **Emmanuel:** S3 JAR upload is blocked by a possible secret/key configuration issue.
+- **Access Provisioning:** A new volunteer requires knowledge transfer on GitHub and AWS access provisioning following Aishwarya Jadhav's departure.
+
+## Next Steps
+- **Ashmitha:** Provide GitHub access to Seniya.
+- **Ashmitha:** Coordinate with Emmanuel to provide the new volunteer with knowledge transfer for GitHub and AWS access provisioning.
+- **Revanth:** Contact Rashmi Bilasker for the missing API list.
+- **Mrunal:** Select a new MVP task while SonarQube integration remains paused.
+- **Venkata:** Pick up an available MVP/CI/CD task, with the database repository as one option.
+- **Emmanuel:** Resolve the volunteer repository S3 upload issue and then review the AI repository.
+- Continue distributing volunteers across repositories to ensure there are no major ownership gaps.
+- Keep the MVP/task tracker updated with current ownership, progress, and blockers before the next weekly sync.
+
+</details>
+```
+
 <details>
 <summary>Meeting – 08/13/2026</summary>
 
