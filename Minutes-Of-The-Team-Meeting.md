@@ -42,7 +42,7 @@ The meeting focused on prioritizing CI/CD pipeline work, reviewing current task 
 - Action: Follow up on the PR review and address any feedback.
 
 ### **Dhara**
-- Update: Created an issue for the **Airpool CI/CD pipeline**.
+- Update: Created an issue for the **AI CI/CD pipeline**.
 - Update: Coordinating with Mrunal on the required code changes.
 - Action: Continue working with Mrunal and progress the pipeline implementation.
 
