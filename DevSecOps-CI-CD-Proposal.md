@@ -16,8 +16,9 @@ We are using following CI/CD pipelines in our webapp repo to build our web appli
 
 
 ### Branching Strategy Diagram
+<img width="802" height="582" alt="Branching_Strategy_Diagram" src="https://github.com/user-attachments/assets/9c7f58ec-ad16-4bf7-87d5-006d2742d764" />
 
-<img width="802" height="582" alt="Branching_strategy_diagram" src="https://github.com/user-attachments/assets/3f4ec04a-9f74-4036-b654-c2677b36e1b4" />
+
 
 Now, on a repository level on GitHub for Java or Python based projects, this is the format in which deployment needs to take place. Our pipeline is designed to maintain a clear separation between environments while ensuring code quality, testing coverage, and stable deployments.
 
