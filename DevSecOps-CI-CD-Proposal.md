@@ -34,7 +34,7 @@ Now, on a repository level on GitHub for Java or Python based projects, this is 
 **Explanation of Flow:** 
 The goal here is to have thoroughly tested code in production. Help developers to quickly develop a new feature/bug fix, test quickly in the Test branch without waiting for approvals, improve the quality of the code with good code coverage by adding more unit tests and maintain good and stable code in the Dev branch.
 1. Developers create feature or bug branches from the Dev branch and use that base to develop the feature/bug on a local level saving progress on a Git branch titled 'yourname_feature/bug-detail_GitHubIssueNum' format.
-2. Compile and make sure that the code you got from the Dev branch is buildable. Then, start working on your task to complete your feature/bug fix.
+2. Compile and make sure that the code you got from the Dev branch is buildable. Before you start working on your task to complete your feature/bug fix, first sync dev branch with Test branch. Create the feature branch and start the development work. 
 3. Once your development work is complete, you need to refresh your local branch from the Test branch. After refresh, make sure the code is buildable in your local branch. 
 4. Then push your code to the Test branch for testing. You do NOT need any approvals for merging your code to the Test branch. Make sure your changes are good. 
 5. Then, continue to add unit test cases for your work in your local branch. Make sure you get good code coverage at least up to 90%. 
