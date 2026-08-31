@@ -1,4 +1,4 @@
-### Following is the proposed flow for our CI/CD using Github Actions.
+![alt](url)### Following is the proposed flow for our CI/CD using Github Actions.
 ![CICD](https://github.com/user-attachments/assets/1f7a04fb-cc49-4e97-90e3-8e557b3ad6af)
 
 
