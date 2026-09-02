@@ -34,16 +34,16 @@ Now, on a repository level on GitHub for Java or Python based projects, this is 
 
 **Explanation of Flow:** 
 The goal here is to have thoroughly tested code in production. Help developers to quickly develop a new feature/bug fix, test quickly in the Test branch without waiting for approvals, improve the quality of the code with good code coverage by adding more unit tests and maintain good and stable code in the Dev branch.
-1. Developers create feature or bug branches from the Dev branch and use that base to develop the feature/bug on a local level saving progress on a Git branch titled 'yourname_feature/bug-detail_GitHubIssueNum' format.
-2. Compile and make sure that the code you got from the Dev branch is buildable. Before you start working on your task to complete your feature/bug fix, first sync dev branch with Test branch. Create the feature branch and start the development work. 
-3. Once your development work is complete, you need to refresh your local branch from the Test branch. After refresh, make sure the code is buildable in your local branch. 
-4. Then push your code to the Test branch for testing. You do NOT need any approvals for merging your code to the Test branch. Make sure your changes are good. 
-5. Then, continue to add unit test cases for your work in your local branch. Make sure you get good code coverage at least up to 90%. 
-6. Then refresh your local branch with the Dev branch and make it buildable, and make sure your feature is working fine one more time.
-7. Then, raise a pull request to merge your code in the Dev branch. Get your changes reviewed by at least two people. 
-8. After getting approvals, merge your code into the Dev branch. Make sure that building on the Dev branch succeeds with your new code.
+1. Developers create feature or bug branches from the **dev** branch and use that base to develop the feature/bug on a local level saving progress on a Git branch titled 'yourname_feature/bug-detail_GitHubIssueNum' format. Our **dev** branch is our pristine branch that has code which was reviewed by at least two senior people and code with at least 90% code coverage.
+2. Compile and make sure that the code you got from the **dev** branch is buildable. Then, immediately sync your code with our **test** branch and start working on your development.
+3. Once your development work is complete, you need to refresh your local branch from the **test **branch. After refresh, make sure the code is buildable in your local branch. 
+4. Then push your code to the **test** branch for testing. You do NOT need any approvals for merging your code to the Test branch. Make sure your changes are good. If there are any failures in this merge process, you need to revert your merge and bring the **test** branch to its previous state.
+5. Then, sync your local branch with **dev** branch to get the latest code from the **dev** branch and continue to add unit test cases for your work in your local branch. Make sure you get good code coverage at least up to 90%. 
+6. Then refresh your local branch with the **dev** branch and make it buildable, and make sure your feature is working fine one more time.
+7. Then, raise a pull request to merge your code in the **dev ** branch. Get your changes reviewed by at least two people. 
+8. After getting approvals, merge your code into the **dev** branch. Make sure that building on the **dev** branch succeeds with your new code. If there are any failures in this build process, you need to revert your changes.
 9. Subsequently, leads will push the code from the Dev branch to the main branch, once in a while. Test the code in this main branch.
-10. Then, the leads or DevOps team pushes the code from the main branch to our AWS S3 for deployment.
+10. Then, the leads or DevOps team pushes the code from the **main** branch to our AWS S3 for deployment. We follow the same guidelines described about to merge code into the **main** branch.
 11. DevOps team pushes the code into production based on our release guidelines.
 
 
