@@ -16,7 +16,8 @@ We are using following CI/CD pipelines in our webapp repo to build our web appli
 
 
 ### Branching Strategy Diagram
-<img width="802" height="582" alt="Branching_Strategy_Diagram" src="https://github.com/user-attachments/assets/9c7f58ec-ad16-4bf7-87d5-006d2742d764" />
+<img width="802" height="582" alt="Branching_strategy_Diagram" src="https://github.com/user-attachments/assets/a9389eb5-07a2-41a4-98f2-d4dd61994372" />
+
 
 
 
