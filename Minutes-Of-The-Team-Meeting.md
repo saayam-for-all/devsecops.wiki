@@ -19,6 +19,95 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 ```markdown
 ```markdown
 <details>
+<summary>Meeting – 09/14/2026</summary>
+
+# Date: 09/14/2026  
+# Meeting Lead: Ashmitha Pandeti  
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+The meeting focused on progress across GitHub issues and CI/CD pipeline work, onboarding new team members, reviewing current blockers, and confirming next steps for active tasks.
+
+## Key Updates & Action Items
+
+### **Pooja**
+- **Issue #48:** Implemented K6 performance benchmarking for API latency, failure rate, and throughput in the staging pipeline.
+- Update: Integrated the benchmarks with GitHub Actions.
+- Update: Investigated CI failures related to fork-based PR validation.
+- Update: Raised **PRs #118–#121**, which are currently under review.
+- Blocker: Needs clarification on the active lead/owner who can review and approve the PRs.
+- Action: Reach out to Revanth regarding Issue #48 and update Ashmitha by Monday if there is no response.
+
+### **Mrunal**
+- Update: Restored functionality to the Data repository's **dev and test branches**.
+- Update: Both branches are now functional and being used for PR testing.
+- Update: Currently working on the **Data repository CI/CD pipeline**.
+- Action: Review the CI/CD-related issues shared by Monica, including **#92154**, and provide an update.
+- Action: Continue updating the weekly tracker with progress.
+
+### **Dhara**
+- **Issue #117:** Raised a PR and received review comments from Mrunal.
+- Action: Address the review comments and continue progressing the PR.
+- Update: Also investigating the removal of **default AWS VPCs**.
+- Action: Create a GitHub issue for the AWS VPC cleanup work and update the tracker.
+
+### **Revanth**
+- Blocker: Still waiting for the Web App team / Rashmi to provide the required **geospatial API**.
+- Update: No response has been received yet.
+- Action: Ashmitha will follow up with Rashmi to help resolve the dependency.
+- Update: Planning to take up **Task #32**.
+- Blocker: Unable to self-assign the task due to changed GitHub access.
+- Action: Re-submit the access form so the required permissions can be restored.
+
+### **Seniya**
+- Update: Received GitHub access.
+- Update: Completed the beginner task and reviewed the project documentation.
+- Action: Review available open issues and select a task to begin working on.
+- Note: Avoid tasks related to **SonarQube integration**.
+- Action: Update the weekly activity tracker once a task is selected.
+
+### **Veni / Krishna**
+- Update: Received GitHub access and completed the beginner onboarding task.
+- Action: Review available open issues and select a suitable task.
+- Note: Avoid tasks related to **SonarQube integration**.
+- Action: Continue attending weekly calls and updating the activity tracker.
+
+### **Naveen**
+- Update: Confirmed that **Task #67** has been closed.
+- Action: Planning to take up **Task #63**.
+- Action: Update Task #63 in the weekly tracker.
+
+## Decisions Made
+- New volunteers should review and select available open issues based on their interests and capacity.
+- **SonarQube integration tasks should not be picked up at this time.**
+- All AWS/access-related requests should be submitted through the official **access request form** rather than through direct messages.
+- Team members should continue updating the weekly activity tracker so work, participation, and blockers remain visible.
+
+## Blockers Requiring Action
+- **Issue #48:** Pooja needs confirmation of the appropriate reviewer/lead for the open PRs.
+- **Revanth:** Waiting for the Web App team / Rashmi to provide the geospatial API.
+- **Revanth:** GitHub permissions currently prevent self-assignment of Task #32.
+- **Access Process:** Clarification may be required for SIAM/AWS-related access requests from the Data team.
+
+## Next Steps
+- **Pooja:** Contact Revanth regarding Issue #48 ownership/review.
+- **Ashmitha:** Follow up with Rashmi regarding Revanth's geospatial API dependency.
+- **Dhara:** Address PR feedback for Issue #117 and create an issue for default AWS VPC cleanup.
+- **Mrunal:** Continue Data repo CI/CD work and review Monica's CI/CD-related issues.
+- **Revanth:** Re-submit the access request and proceed with Task #32 once permissions are available.
+- **Seniya:** Pick an open non-SonarQube issue and update the tracker.
+- **Veni / Krishna:** Pick an open non-SonarQube issue and update the tracker.
+- **Naveen:** Begin Task #63 and update the tracker.
+- **All Team Members:** Keep the weekly activity tracker updated with task progress, blockers, and current ownership.
+
+## Announcements
+- **Job Opportunity:** Naveen shared an Infosys opportunity for **Java Full-Stack Developers**.
+- **Job ID:** 151081BR.
+- The role includes Java/backend experience along with DevOps skills such as CI/CD, GitLab, Terraform, and AWS.
+- Interested members were encouraged to review the opportunity and use referrals where available.
+
+</details>
+<details>
 <summary>Meeting – 08/24/2026</summary>
 
 # Date: 08/24/2026  
