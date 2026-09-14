@@ -16,8 +16,7 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
-```markdown
-```markdown
+
 <details>
 <summary>Meeting – 09/14/2026</summary>
 
@@ -107,6 +106,7 @@ The meeting focused on progress across GitHub issues and CI/CD pipeline work, on
 - Interested members were encouraged to review the opportunity and use referrals where available.
 
 </details>
+
 <details>
 <summary>Meeting – 08/24/2026</summary>
 
