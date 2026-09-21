@@ -17,7 +17,7 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
-<summary>Meeting – 09/21/2026</summary>
+<summary>Meeting – 09/17/2026</summary>
 
 # Date: 09/21/2026  
 # Meeting Lead: Ashmitha Pandeti  
@@ -138,7 +138,7 @@ The meeting focused on current GitHub issues, CI/CD pipeline progress, repositor
 
 </details>
 <details>
-<summary>Meeting – 09/14/2026</summary>
+<summary>Meeting – 09/10/2026</summary>
 
 # Date: 09/14/2026  
 # Meeting Lead: Ashmitha Pandeti  
