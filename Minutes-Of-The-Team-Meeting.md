@@ -16,7 +16,127 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
  Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
+<details>
+<summary>Meeting – 09/21/2026</summary>
 
+# Date: 09/21/2026  
+# Meeting Lead: Ashmitha Pandeti  
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+The meeting focused on current GitHub issues, CI/CD pipeline progress, repository ownership, access and PR blockers, and standardizing the CI/CD approach across repositories. The team also aligned on prioritizing existing open issues and assigning contributors to remaining repository pipeline work.
+
+## Key Updates & Action Items
+
+### **Seniya**
+- **Issue #90:** Working on adding the Python lint feature.
+- Update: Changes have been pushed to GitHub.
+- Blocker: PR check is failing due to an organization security policy.
+- **Issue #84:** Beginner/getting-started task completed.
+- Action: Ashmitha to follow up on the Issue #90 blocker.
+- Action: Review other open issues while the blocker is being investigated.
+
+### **Yash**
+- **Issue #46 / PR #112:** Work is in progress.
+- Blocker: CI checks are failing and repository access needs to be confirmed.
+- Action: Check whether the requested repository access has been granted.
+- Action: Coordinate with the QA team to understand their test implementation and use it for the CI/CD work.
+- Action: Follow up with Emmanuel/Dhara after the QA discussion.
+
+### **Venkata**
+- **Issue #43:** Worked on automating Docker image pushes to AWS ECR.
+- Update: Cloned the Volunteer repository, created a working branch from the latest dev branch, and reviewed the existing GitHub Actions and Docker configuration.
+- Update: Planning to replace the Docker-to-S3 workflow with Docker-to-ECR automation.
+- Blocker: Waiting for clarification/response from Satvik regarding the existing implementation.
+- Decision: Since Naveen is already working on the Database repository, Venkata will focus on the **Request repository** for CI/CD pipeline work.
+
+### **Samreen**
+- **Issue #75:** Reassigned from Dhara to Samreen.
+- Update: GitHub assignment/access was confirmed during the meeting.
+- Action: Begin work on Issue #75.
+- Additional Support: Samreen expressed interest in supporting the Python repository CI/CD work with Dhara if capacity allows.
+
+### **Pooja**
+- **Issue #48:** Continuing work based on review feedback received from Mrunal.
+- Action: Implement the requested changes this week and update the tracker.
+
+### **Mrunal**
+- **Data Repository CI/CD:** Pipeline development and testing are in progress.
+- Update: Completed a demo with a Data team POC.
+- Update: Another review/demo is planned for next week.
+- Action: If the Data team approves the workflow, proceed with merging the changes.
+
+### **Monica**
+- **PR #92:** Conflicts resolved and all checks are passing; ready to merge.
+- **PR #154:** Review changes have been applied.
+- Blocker: Build is failing because of a pre-existing broken test in the Volunteer repository.
+- Action: Emmanuel to review PR #154 and investigate the failing test.
+
+### **Dhara**
+- Update: Continue work on deleting default AWS VPCs.
+- **AI Repository CI/CD:** Baseline pipeline implementation is complete, with further standardization/refinement required based on the current branching strategy.
+- Action: Continue refining the AI repository CI/CD pipeline.
+- Decision: Focus primarily on **Python repositories** as part of the CI/CD standardization effort.
+
+### **Emmanuel**
+- Update: Working with Dhara to establish a standardized CI/CD pipeline approach.
+- Decision: Focus primarily on **Java repositories**.
+- Action: Review Monica's PR #154.
+- Action: Provide Ashmitha with the list of repositories and remaining CI/CD work so ownership can be distributed.
+- Goal: Finalize a working CI/CD standard on initial repositories before replicating it across the remaining repositories.
+
+### **Revanth**
+- Update: Received the required geospatial API from Rashmi.
+- Update: Started implementation/testing using the API.
+- Status: Previous external dependency is resolved.
+- Issue: Some minor implementation issues remain, but no major blocker was reported.
+
+### **Naveen**
+- **Task #63 – Database Repository CI/CD:** In progress.
+- Update: GitHub Actions implementation is largely completed using the temporary database setup.
+- Pending: Verify the Volunteer onboarding integration test.
+- Pending: Begin CD/deployment stages.
+- Pending: Complete database validation.
+- Decision: Continue ownership of the Database repository CI/CD work.
+
+### **Veni**
+- Update: Beginner task completed.
+- Update: Has not yet selected a new GitHub issue.
+- Action: Review open issues and support one of the remaining CI/CD repositories.
+- Action: Coordinate with Emmanuel to identify an appropriate repository.
+
+## Decisions Made
+- Prioritize **closing existing open issues** before creating additional new issues.
+- Establish a stable CI/CD implementation on the initial repositories before replicating the approach across all repositories.
+- **Dhara:** Focus on Python repository pipeline standardization.
+- **Emmanuel:** Focus on Java repository pipeline standardization.
+- **Naveen:** Continue Database repository CI/CD.
+- **Venkata:** Take up the Request repository CI/CD work.
+- Remaining repository ownership will be assigned after Emmanuel shares the pending repository list.
+- The team will review the CI/CD/branching proposal and raise concerns or improvements before the next discussion with Raul.
+
+## Blockers Requiring Action
+- **Seniya – Issue #90:** PR check failing due to organization security policy.
+- **Yash – Issue #46 / PR #112:** CI failures and repository access confirmation required; QA coordination needed.
+- **Monica – PR #154:** Build blocked by a pre-existing failing test in the Volunteer repository.
+- **Venkata – Issue #43:** Waiting for clarification from Satvik regarding the previous implementation/activity status.
+- Remaining repository CI/CD ownership still needs to be finalized.
+
+## Next Steps
+- **Ashmitha:** Follow up on Seniya's Issue #90 blocker.
+- **Ashmitha:** Coordinate repository assignments after receiving the pending repo list from Emmanuel.
+- **Yash:** Sync with QA and continue Issue #46.
+- **Venkata:** Transition focus to the Request repository CI/CD work.
+- **Samreen:** Begin Issue #75 and coordinate with Dhara if supporting Python pipeline work.
+- **Pooja:** Complete requested changes for Issue #48.
+- **Mrunal:** Complete the next Data team review and move toward merging the Data repo workflow.
+- **Emmanuel:** Review PR #154 and provide the pending repository list.
+- **Dhara & Emmanuel:** Continue standardizing the CI/CD workflow for Python and Java repositories.
+- **Naveen:** Continue Task #63 and complete the remaining CD/database validation work.
+- **Veni:** Coordinate with Emmanuel and pick up an available CI/CD repository.
+- **All Members:** Continue updating the weekly tracker with current task status, blockers, and repository ownership.
+
+</details>
 <details>
 <summary>Meeting – 09/14/2026</summary>
 
