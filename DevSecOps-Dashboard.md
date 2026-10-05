@@ -14,7 +14,7 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **ai**          | main       | Python   | -              | yes         |   Mrunal Kapture/ Dhara Deshpande               | -         | -         | not yet completed | - | Divya |
 |                 | dev        | Python   | -              | yes         |   Mrunal Kapture/ Dhara Deshpande                   | -         | -         | not yet completed | - | Divya |
 |                 | test       | Python   | -              | yes         |   Mrunal Kapture/ Dhara Deshpande                   | -         | -         | not yet completed | - | Divya |
-| **ml**          | main       | Python   | -              | no          |      Uzair Syed/ Nadeem Mohammad             | -         | -         | not yet completed | - | - |
+| **data**          | main       | Python   | -              | no          |      Uzair Syed/ Nadeem Mohammad             | -         | -         | not yet completed | - | - |
 |                 | dev        | Python   | -              | no          |     Uzair Syed/ Nadeem Mohammad               | -         | -         | not yet completed | - | - |
 |                 | test       | Python   | -              | no          |      Uzair Syed/ Nadeem Mohammad             | -         | -         | not yet completed | - | - |
 | **_request_**     | main       | Java     | -              | yes         |  Sathya Gundla/ Mythri Gowda                | -         | -         | -             | - | - |
