@@ -17,6 +17,85 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
+<summary>
+Meeting – 10/15/2026</summary>
+
+# Date: 10/15/2026  
+# Time: 4:00 PM to 4:30 PM PST  
+# Meeting Lead: [Name]  
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+The DevSecOps team shared progress on GitHub issues and CI/CD workflows across several repositories, covered access requests and pending reviews, and welcomed a new member who has completed onboarding.
+
+## Key Updates & Action Items
+
+### **Krishna**
+- Update: Working with Dhara on Step Functions and microservices.
+
+### **Pooja**
+- Update: Working with the Data Engineering team.
+- Update: Completed **Issue #422** and **Issue #506**.
+- Action: A new issue will be assigned.
+
+### **Seniya**
+- Update: Worked on **Issue #90** and **Issue #75**; a review is still needed.
+- **Issue #74:** Almost done, and a PR has been opened.
+- Action: Get the pending review completed.
+
+### **Samreen**
+- Update: Worked on **Issue #91**.
+- Update: Working on the Request repository.
+
+### **Mrunal**
+- Update: Working with Samreen on the CI/CD workflow.
+- Update: Working on CI/CD for the Data repository.
+- Blocker: Infrastructure on AWS needs to be confirmed.
+
+### **Krishna (design workflows)**
+- Update: Working on design workflows with Dipali.
+- Blocker: Still waiting on some material.
+- Update: Separately working on the linearization of files.
+
+### **Yash Sharma**
+- **Issue #79:** Completed, and the work has been pushed.
+- Action: Work needs to be reviewed.
+- Update: Raised an AWS access request.
+
+### **Dhara Deshpande**
+- Update: Working on CI/CD for the AI repository; the AI team wants modifications, which she is working on.
+- Update: Working on **Task #207**.
+- **Issue #139:** Initial study is done.
+- Blocker: Needs access to the Request repository.
+
+### **Chandra**
+- Update: Completed the onboarding task.
+- Action: Get familiar with the open issues and likely start working on one.
+
+### **Krishnaveni**
+- Update: Working on CI/CD workflows.
+
+### **Emmanuel**
+- Action: Work with all the tech leads to enhance every repository.
+
+## Blockers Requiring Action
+- **Mrunal and Samreen:** AWS infrastructure needs to be confirmed for the CI/CD workflow.
+- **Dhara – Issue #139:** Access to the Request repository is needed.
+- **Yash:** AWS access request has been raised.
+- **Krishna:** Waiting on material for the design workflows.
+- **Seniya – Issues #90 and #75:** Review still pending.
+- **Yash – Issue #79:** Pushed work needs review.
+
+## Next Steps
+- **Pooja:** Pick up the newly assigned issue.
+- **Seniya:** Complete Issue #74 and get the PR reviewed.
+- **Chandra:** Review open issues and start on one.
+- **Emmanuel:** Work with the tech leads to enhance every repository.
+- **All Members:** Continue updating the weekly tracker with current task status, blockers, and repository ownership.
+
+</details>
+
+<details>
 <summary>Meeting – 09/17/2026</summary>
 
 # Date: 09/21/2026  
