@@ -43,7 +43,7 @@ The goal here is to have thoroughly tested code in production. Help developers t
 6. Then refresh your local branch with the **dev** branch and make it buildable, and make sure your feature is working fine one more time.
 7. Then, raise a pull request to merge your code in the **dev** branch. Get your changes reviewed by at least two people. 
 8. After getting approvals, merge your code into the **dev** branch. Make sure that building on the **dev** branch succeeds with your new code. If there are any failures in this build process, you need to revert your changes.
-9. Subsequently, leads will push the code from the Dev branch to the main branch, once in a while. Test the code in this main branch.
+9. Subsequently, leads will push the code from the **dev** branch to the **main** branch, once in a while to make releases. Test the code in this **main** branch and move the archives for the **production**. **Main** branch can also be referred to as our **release** branch. Whenever there are any bugs in our **production** code, we make the fixes in the **main** branch, push the fix to the **production** quickly and move the fix back to the **dev** branch.
 10. Then, the leads or DevOps team pushes the code from the **main** branch to our AWS S3 for deployment. We follow the same guidelines described about to merge code into the **main** branch.
 11. DevOps team pushes the code into production based on our release guidelines.
 
