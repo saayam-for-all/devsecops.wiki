@@ -22,7 +22,7 @@ Meeting – 10/15/2026</summary>
 
 # Date: 10/15/2026  
 # Time: 4:00 PM to 4:30 PM PST  
-# Meeting Lead: [Name]  
+# Meeting Lead: Srushti Borikar  
 # Meeting Type: Weekly PM Sync  
 
 ## Meeting Overview
