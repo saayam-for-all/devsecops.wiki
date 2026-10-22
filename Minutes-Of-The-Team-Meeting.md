@@ -17,6 +17,97 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
+<summary>Meeting – 10/22/2026</summary>
+
+# Date: 10/22/2026  
+# Time: 4:00 PM PST  
+# Meeting Lead: Srushti Borikar  
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+The DevSecOps team shared progress on CI/CD pipelines, Step Function workflows, and GitHub issues. The team also covered pending reviews, access and credential needs, and onboarding of new members.
+
+## Key Updates & Action Items
+
+### **Krishna**
+- Update: AWS access received.
+- Update: Working with Rashmi and the backend team.
+
+### **Dhara**
+- Update: Working on Step Functions.
+- Update: Working with the AI team to better understand their repositories.
+- Update: Preparing a demo of the CI/CD pipeline.
+- Action: Present the CI/CD pipeline demo to Mr. Rao.
+
+### **Mrunal**
+- Update: Reviewed three repositories.
+- Update: Working with Dhara on the CI/CD pipeline.
+- Update: Working with Samreen on the Request repository; an update is expected within the next 2 weeks.
+
+### **Krishna Kumar**
+- Action: Find a task to pick up.
+
+### **Yash Sharma**
+- Update: Working with Rashmi.
+- **Issue #79:** Completed.
+- Action: Issue #79 needs a reviewer.
+- Action: Needs a new issue to work on.
+
+### **Samreen**
+- **Issue #139:** Completed.
+- Update: Creating Step Function workflows.
+- Update: Working with Mrunal on the Request repository; an update is expected within the next 2 weeks.
+
+### **Pooja**
+- **Issue #74:** Raised and awaiting review.
+- Update: Also working on **Issues #128 and #127**.
+- Update: Working with the Data Engineering team.
+- Action: Needs a reviewer for Issue #74.
+
+### **Aziz**
+- Update: Recently joined and working on onboarding tasks.
+
+### **Srivant**
+- Update: Uploaded the documentation for **Task #48**.
+- Blocker: Needs test credentials.
+- **Issue #42:** Picked up, expected to be completed in the next 2 to 3 weeks.
+
+### **Emmanuel**
+- Update: Working on improving all the repositories and assigning tasks to team members.
+- Update: Checking for issues that need to be reviewed.
+
+### **Kapil**
+- Update: Working on providing AWS access to everyone.
+
+### **Siri**
+- Update: Recently joined and completing onboarding tasks.
+
+### **Monica**
+- Update: Open to picking up new tasks.
+- **PR #92 (DevSecOps repository):** Ready to merge.
+- **PR #154 (Volunteer repository):** Awaiting review.
+- **PR #2 (Communications repository):** Awaiting review.
+- Action: Reviews needed for PR #154 and PR #2.
+
+## Blockers Requiring Action
+- **Yash – Issue #79:** Review needed, and a new issue needs to be assigned.
+- **Pooja – Issue #74:** Review needed.
+- **Monica – PR #154 and PR #2:** Both awaiting review.
+- **Srivant – Task #48:** Test credentials needed.
+- **Krishna Kumar:** Needs a task assigned.
+
+## Next Steps
+- **Dhara:** Present the CI/CD pipeline demo to Mr. Rao.
+- **Mrunal and Samreen:** Share an update on the Request repository within the next 2 weeks.
+- **Srivant:** Complete Issue #42 over the next 2 to 3 weeks.
+- **Krishna Kumar and Yash:** Pick up new issues.
+- **Aziz and Siri:** Continue onboarding tasks.
+- **Emmanuel:** Continue improving the repositories, assigning tasks, and identifying issues that need review.
+- **Kapil:** Continue providing AWS access to team members.
+- **Monica:** Pick up a new task once her PRs are reviewed.
+- **All Members:** Continue updating the weekly tracker with current task status, blockers, and repository ownership.
+
+</details><details>
 <summary>
 Meeting – 10/15/2026</summary>
 
