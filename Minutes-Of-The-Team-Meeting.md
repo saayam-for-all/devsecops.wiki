@@ -67,7 +67,7 @@ The DevSecOps team shared progress on CI/CD pipelines, Step Function workflows, 
 ### **Aziz**
 - Update: Recently joined and working on onboarding tasks.
 
-### **Srivant**
+### **Revanth**
 - Update: Uploaded the documentation for **Task #48**.
 - Blocker: Needs test credentials.
 - **Issue #42:** Picked up, expected to be completed in the next 2 to 3 weeks.
@@ -93,13 +93,13 @@ The DevSecOps team shared progress on CI/CD pipelines, Step Function workflows, 
 - **Yash – Issue #79:** Review needed, and a new issue needs to be assigned.
 - **Pooja – Issue #74:** Review needed.
 - **Monica – PR #154 and PR #2:** Both awaiting review.
-- **Srivant – Task #48:** Test credentials needed.
+- **Revanth – Task #48:** Test credentials needed.
 - **Krishna Kumar:** Needs a task assigned.
 
 ## Next Steps
 - **Dhara:** Present the CI/CD pipeline demo to Mr. Rao.
 - **Mrunal and Samreen:** Share an update on the Request repository within the next 2 weeks.
-- **Srivant:** Complete Issue #42 over the next 2 to 3 weeks.
+- **Revanth:** Complete Issue #42 over the next 2 to 3 weeks.
 - **Krishna Kumar and Yash:** Pick up new issues.
 - **Aziz and Siri:** Continue onboarding tasks.
 - **Emmanuel:** Continue improving the repositories, assigning tasks, and identifying issues that need review.
