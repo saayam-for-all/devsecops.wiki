@@ -17,6 +17,86 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
+<summary>Meeting – 10/29/2026</summary>
+
+# Date: 10/29/2026  
+# Time: 4:00 PM to 4:30 PM PST  
+# Meeting Lead: Srushti Borikar  
+# Meeting Type: Weekly PM Sync  
+
+## Meeting Overview
+The DevSecOps team shared progress on AWS access management, Step Function workflows, CI/CD pipelines, and GitHub issues. The team also covered pending reviews, a blocker that needs escalation, and upcoming work for the next few weeks.
+
+## Key Updates & Action Items
+
+### **Krishna Sharma**
+- Update: Worked with Kapil on AWS access creation and continues to help manage and grant AWS access to team members.
+- Update: Continuing work on Step Function workflows; deployed a baseline state machine model and is building on it.
+- Blocker: Needs backend access to all the responses of the AWS access forms.
+
+### **Samreen**
+- **Issue #137:** In progress.
+- Update: Updated the GitHub Actions workflows.
+- Action: Move on to the CI/CD pipeline next.
+
+### **Krishna Kumar**
+- Blocker: Still waiting on the design related material from Pallavi.
+- Action: This blocker needs to be escalated.
+
+### **Yash Sharma**
+- Update: Connected with Kapil for AWS access.
+- Update: Worked with Mrunal on the Request repository.
+- Update: Currently working on the Data repository.
+- Action: Raise a PR for the Data repository work soon.
+
+### **Pooja**
+- **Issue #75:** Worked on it and raised a PR.
+- Blocker: PR is awaiting review.
+- Update: Working with the Database team.
+- Update: Working with the Geospatial team.
+
+### **Mrunal**
+- Update: Working on an issue from the Data repository and raised a PR, which is currently under review.
+- Update: Created two new issues, **Issue #153** and **Issue #152**.
+
+### **Dhara**
+- Update: Working on Step Function workflows for the Request microservices.
+- Update: Created a new task.
+- Update: Working on the CI/CD pipeline for the Geospatial repository.
+
+### **Chandra**
+- **Issue #137:** Currently working on it.
+- Update: Reviewed several issues and committed changes.
+- Action: Pick up **Issue #32** next.
+
+### **Revanth**
+- **Task #48:** Received the test access that was needed from last week.
+- Action: Needs someone to review Task #48.
+- **Task #42:** Reviewing the syntax; expects to share a concrete update in 1 to 2 weeks.
+
+### **Emmanuel**
+- Update: Met with all the dev tech leads.
+- Update: Working on the CI/CD pipeline and making sure everyone gets tasks on time.
+- Update: Tracking and reviewing issues and helping team members.
+
+## Blockers Requiring Action
+- **Krishna Kumar:** Waiting on design related material from Pallavi; needs to be escalated.
+- **Krishna Sharma:** Needs backend access to all the AWS access form responses.
+- **Pooja – Issue #75:** PR awaiting review.
+- **Revanth – Task #48:** Needs a reviewer.
+- **Mrunal:** PR for the Data repository issue is under review.
+
+## Next Steps
+- **Krishna Kumar:** Blocker to be escalated so the design material can be obtained.
+- **Krishna Sharma:** Continue managing AWS access with Kapil and building on the Step Function baseline model.
+- **Samreen:** Move on to the CI/CD pipeline after finishing the GitHub Actions workflow updates.
+- **Yash:** Raise the PR for the Data repository work.
+- **Chandra:** Pick up Issue #32 after Issue #137.
+- **Revanth:** Share a concrete update on Task #42 in 1 to 2 weeks.
+- **Emmanuel:** Continue tracking tasks and reviewing issues with the tech leads.
+- **All Members:** Continue updating the weekly tracker with current task status, blockers, and repository ownership.
+
+</details><details>
 <summary>Meeting – 10/22/2026</summary>
 
 # Date: 10/22/2026  
