@@ -17,6 +17,77 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
+<summary>Meeting – 11/05/2026</summary>
+
+# Date: 11/05/2026  
+# Time: 4:00 PM to 4:30 PM PST  
+# Meeting Lead: Srushti Borikar  
+# Meeting Type: Weekly PM Sync (Thursday call)  
+
+## Meeting Overview
+The DevSecOps team shared progress on CI/CD pipelines, code coverage, Step Function work, and GitHub issues. The team also covered pending reviews and access, and welcomed new members who are starting their onboarding.
+
+## Key Updates & Action Items
+
+### **Siri**
+- Update: Completed her onboarding steps.
+- **Issue #152:** Picked up.
+
+### **Samreen**
+- **Task #137:** In progress.
+- Update: Implementing code coverage, starting with CI and then moving on to CD.
+- Update: Completed the changes and pushed her updates.
+- Blocker: Waiting for collaborator access.
+- Action: Start on CD once access is granted.
+
+### **Yash Sharma**
+- **Issue #79:** Raised a PR, which Mrunal approved.
+- Action: Pick up **Issue #139** next.
+
+### **Krishna Kumar**
+- Update: Received the Data Analytics repository from Sana.
+- Update: Mapped the underlying structure of the data analytics work.
+- Action: Wants to learn more about the CI/CD pipeline.
+
+### **Mahesh**
+- Update: Recently joined the DevSecOps team and is getting familiar through onboarding.
+
+### **Dhara**
+- Update: Working on the Step Function issue.
+- Note: Was traveling this week, so there is no update.
+
+### **Pooja**
+- **Issue #75:** Opened a PR and requested review and feedback.
+- Update: Working with the Geospatial team.
+
+### **Revanth**
+- **Task #42:** Tested Locust locally.
+- Update: Everything is ready, including the GitHub documentation.
+- Action: Push the changes in the next few days.
+
+### **Deepthi**
+- Update: Recently joined.
+- Action: Complete the onboarding tasks and get GitHub access.
+
+## Blockers Requiring Action
+- **Samreen – Task #137:** Needs collaborator access so she can continue with CD.
+- **Pooja – Issue #75:** PR awaiting review and feedback.
+- **Krishna Kumar:** Needs information on the CI/CD pipeline.
+- **Deepthi:** GitHub access still needs to be set up.
+
+## Next Steps
+- **Samreen:** Continue with CI and code coverage, then start on CD once collaborator access is granted.
+- **Yash:** Pick up Issue #139.
+- **Krishna Kumar:** Get up to speed on the CI/CD pipeline and continue mapping the Data Analytics repository.
+- **Mahesh:** Continue onboarding.
+- **Dhara:** Continue the Step Function issue and share an update next week.
+- **Pooja:** Follow up on the review of Issue #75 and continue the Geospatial work.
+- **Revanth:** Push the Task #42 changes in the next few days.
+- **Siri:** Continue with Issue #152.
+- **Deepthi:** Complete onboarding tasks and get GitHub access.
+- **All Members:** Continue updating the weekly tracker with current task status, blockers, and repository ownership.
+
+</details><details>
 <summary>Meeting – 10/29/2026</summary>
 
 # Date: 10/29/2026  
