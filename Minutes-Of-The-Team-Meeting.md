@@ -17,6 +17,86 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
+<summary>Meeting – 11/12/2026</summary>
+
+# Date: 11/12/2026  
+# Time: 4:00 PM to 4:30 PM PST  
+# Meeting Lead: Srushti Borikar  
+# Meeting Type: Weekly PM Sync (Thursday call)  
+
+## Meeting Overview
+The DevSecOps team shared progress on CI pipelines, Geospatial work, AWS provisioning, and GitHub issues. Several PRs are ready or awaiting review, and new members are getting started with onboarding and access.
+
+## Key Updates & Action Items
+
+### **Siri**
+- **Issue #152:** Completed, and all checks passed.
+- **Issue #137:** Working on it with Samreen; the work is done.
+- Action: Submit the PR tonight.
+
+### **Pooja**
+- Update: Working with the Geospatial team as Engineer 3 on the **SPW102** work.
+- Status: In progress.
+
+### **Samreen**
+- **Issue #137:** The CI part is done.
+- Blocker: PR is pending.
+
+### **Krishna Sharma**
+- Update: Was traveling this week, but looked into AWS provisioning for several team members today.
+- Action: Pick up **Issues #53 and #94** next.
+
+### **Mrunal**
+- Update: Working on the CI pipeline for the Data team.
+- Blocker: PR is awaiting review.
+
+### **Mahesh**
+- Update: Recently joined and will complete the onboarding task.
+- Action: Looking for appropriate issues to pick up.
+
+### **Chandra**
+- **Issue #32:** Created a Python program with a feature to run the check.
+- Update: Added a feature to check multiple buckets.
+
+### **Revanth**
+- **Issue #142:** Completed.
+- Update: Resolving the dependencies between **Issue #42** and **Issue #48**.
+
+### **Mohan**
+- Update: Recently joined.
+- Action: Get GitHub access and complete onboarding.
+
+### **Emmanuel**
+- Update: Reviewing pending GitHub PRs for everyone.
+
+### **Kapil**
+- Update: Working on access provisioning.
+
+### **Monica**
+- Action: Coordinate with Siri on **Issue #152**.
+
+## Blockers Requiring Action
+- **Samreen – Issue #137:** PR is pending.
+- **Mrunal:** CI pipeline PR for the Data team needs review.
+- **Mohan:** GitHub access needs to be set up.
+- **Mahesh:** Needs appropriate issues to pick up.
+- **Revanth – Issues #42 and #48:** Dependencies between the two need to be resolved.
+
+## Next Steps
+- **Siri:** Submit the PR tonight, and coordinate with Monica on Issue #152.
+- **Samreen:** Get the Issue #137 PR through, then continue.
+- **Krishna Sharma:** Pick up Issues #53 and #94.
+- **Mrunal:** Get the CI pipeline PR reviewed.
+- **Mahesh:** Complete onboarding and find suitable issues.
+- **Mohan:** Get GitHub access and complete onboarding.
+- **Chandra:** Continue Issue #32.
+- **Revanth:** Resolve the dependencies between Issues #42 and #48.
+- **Emmanuel:** Continue reviewing pending PRs.
+- **Kapil:** Continue access provisioning.
+- **Pooja:** Continue the Geospatial work.
+- **All Members:** Continue updating the weekly tracker with current task status, blockers, and repository ownership.
+
+</details><details>
 <summary>Meeting – 11/05/2026</summary>
 
 # Date: 11/05/2026  
