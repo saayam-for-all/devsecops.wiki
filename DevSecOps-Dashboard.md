@@ -1,37 +1,37 @@
 # 🚀 DevSecOps Build & Code Quality Dashboard
 _Please do not edit/change structure before reaching out to the DevSecOps team_
-| Repository Name | Branch Name | Codebase | Issues Pending | Build Status | DevOps Members | QA Support | SonarQube | Code Coverage | Additional Requirements | Team level POC |
-|-----------------|------------|----------|----------------|-------------|---------------------|-----------|-----------|---------------|------------------------|----------------|
-| **_webapp_**      | main       | ReactJS  | -              | yes         |     Karthik Edhala                 | yes       | not yet integrated | yes | - | Rashmi |
-|                 | dev        | ReactJS  | -              | yes         |    Karthik Edhala                  | yes       | not yet integrated | yes | - | Rashmi |
-|                 | test       | ReactJS  | -              | yes         |    Karthik Edhala                 | yes       | not yet integrated | yes | - | Rashmi |
-| **mobileapp**   | main       | React Native | not yet completed | In Progress | Pratibha Nekkanti | - | - | not yet completed | - | - |
-|                 | dev        | React Native | not yet completed | In Progress | Pratibha Nekkanti  | - | - | not yet completed | - | - |
-|                 | test       | React Native | not yet completed | In Progress | Pratibha Nekkanti  | - | - | not yet completed | - | - |
-| **_volunteer_**   | main       | Java     | -              | Yes      |  Emmanuel Uwujare               | -         | In Progress       | -             | - | Arjun |
-|                 | dev        | Java     | -             | Yes      |   Emmanuel Uwujare                | -         | In Progress       | -             | - | Arjun |
-|                 | test       | Java     | -             | Yes      |   Emmanuel Uwujare                  | -         | In Progress        | -             | - | Arjun |
-| **ai**          | main       | Python   | -              | yes         |   Mrunal Kapture/ Dhara Deshpande               | -         | -         | not yet completed | - | Divya |
-|                 | dev        | Python   | -              | yes         |   Mrunal Kapture/ Dhara Deshpande                   | -         | -         | not yet completed | - | Divya |
-|                 | test       | Python   | -              | yes         |   Mrunal Kapture/ Dhara Deshpande                   | -         | -         | not yet completed | - | Divya |
-| **data**          | main       | Python   | -              | no          |      Uzair Syed/ Nadeem Mohammad             | -         | -         | not yet completed | - | - |
-|                 | dev        | Python   | -              | no          |     Uzair Syed/ Nadeem Mohammad               | -         | -         | not yet completed | - | - |
-|                 | test       | Python   | -              | no          |      Uzair Syed/ Nadeem Mohammad             | -         | -         | not yet completed | - | - |
-| **_request_**     | main       | Java     | -              | yes         |  Sathya Gundla/ Mythri Gowda                | -         | -         | -             | - | - |
-|                 | dev        | Java     | -              | yes         |    Sathya Gundla/ Mythri Gowda                 | -         | -         | -             | - | - |
-|                 | test       | Java     | -              | yes         |    Sathya Gundla/ Mythri Gowda                 | -         | -         | -             | - | - |
-| **spatial**     | main       |  Python        | -              | No         |   Nandhini/ Abdul Afridi Shaik                 | No       | not yet integrated | No | - | - |
-|                 | dev        |  Python        | -              | No           |  Nandhini/ Abdul Afridi Shaik                     | No        | not yet integrated | -   | - | - |
-|                 | test       |  Python        | -              | No           |   Nandhini/ Abdul Afridi Shaik                    | No         | not yet integrated | -   | - | - |
-| **_database_**     | main       |  SQL       | -              | In Progress         |     Ashirwad Srivastava/ Kritika Goyal               | No       | not yet integrated | - | - | - |
-|                 | dev        |  SQL      | -              | In Progress           |   Ashirwad Srivastava/ Kritika Goyal                 | No        | not yet integrated | -   | - | - |
-|                 | test       |  SQL     | -              | In Progress           |   Ashirwad Srivastava/ Kritika Goyal                  | No         | not yet integrated | -   | - | - |
-| **Data Engineering**     | main       | -     | -              | -      |   Harsh Sankhala/ Dheeraj Sandadi/ Loel Maansi                  | -         | -         | -             | - | - |
-|                 | dev        | -     | -              | -         |   Harsh Sankhala/ Dheeraj Sandadi/ Loel Maansi                   | -         | -         | -             | - | - |
-|                 | test       | -     | -              | -        |   Harsh Sankhal/ Dheeraj Sandadi/ Loel Maansi                   | -         | -         | -             | - | - |
-| **Data Analytics**     | main       | Python     | -              | -        |    Mohammed Junaid/ Nandhita Reddy/ Ashikul Kabir                 | -         | -         | -             | - | - |
-|                 | dev        | Python     | -              | -        |   Mohammed Junaid/ Nandhita Reddy/ Ashikul Kabir                  | -         | -         | -             | - | - |
-|                 | test       | Python     | -              | -         |  Mohammed Junaid/ Nandhita Reddy/ Ashikul Kabir                   | -         | -         | -             | - | - |
-| **_Communication_**     | main       | Python     | -              | -         |   Parth Deshmukh/ Anuhya Mandava/ Abdulla Fazil/ Shubhi Sinha                   | -         | -         | -             | - | - |
-|                 | dev        | Python     | -              | -       |     Parth Deshmukh/ Anuhya Mandava/ Abdulla Fazil/ Shubhi Sinha                 | -         | -         | -             | - | - |
-|                 | test       | Python     | -              | -       |    Parth Deshmukh/ Anuhya Mandava/ Abdulla Fazil/ Shubhi Sinha                  | -         | -         | -             | - | - |
+| Repository Name | Branch Name | Codebase | Issues Pending | Build Status (%) | Setup Env Status (%) | Test Status (%) | Code Coverage Status (%) | DevOps Members | QA Support | SonarQube | Additional Requirements | Team level POC |
+|-----------------|------------|----------|----------------|-------------|----------------|-------------|----------------------|---------------------|-----------|-----------|------------------------|----------------|
+| **_webapp_**      | main       | ReactJS  | -              | -         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
+|                 | dev        | ReactJS  | -              | -         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
+|                 | test       | ReactJS  | -              | -         | - | - | - |                     | yes       | not yet integrated | - | Rashmi |
+| **mobileapp**   | main       | React Native | not yet completed | - | - | - | - |  | - | - | - | - |
+|                 | dev        | React Native | not yet completed | - | - | - | - |   | - | - | - | - |
+|                 | test       | React Native | not yet completed | - | - | - | - |   | - | - | - | - |
+| **_volunteer_**   | main       | Java     | -              | Yes      | - | - | - |  Emmanuel Uwujare               | -         | In Progress       | - | Arjun |
+|                 | dev        | Java     | -             | Yes      | - | - | - |   Emmanuel Uwujare                | -         | In Progress       | - | Arjun |
+|                 | test       | Java     | -             | Yes      | - | - | - |   Emmanuel Uwujare                  | -         | In Progress        | - | Arjun |
+| **ai**          | main       | Python   | -              | yes         | - | - | - |    Dhara Deshpande / Mrunal Kapture               | -         | -         | - | Divya |
+|                 | dev        | Python   | -              | yes         | - | - | - |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - | Divya |
+|                 | test       | Python   | -              | yes         | - | - | - |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - | Divya |
+| **data**          | main       | Python   | -              | no          | - | - | - |                   | -         | -         | - | - |
+|                 | dev        | Python   | -              | no          | - | - | - |                    | -         | -         | - | - |
+|                 | test       | Python   | -              | no          | - | - | - |                   | -         | -         | - | - |
+| **_request_**     | main       | Java     | -              | yes         | - | - | - |                  | -         | -         | - | - |
+|                 | dev        | Java     | -              | yes         | - | - | - |                     | -         | -         | - | - |
+|                 | test       | Java     | -              | yes         | - | - | - |                     | -         | -         | - | - |
+| **spatial**     | main       |  Python        | -              | No         | - | - | - |                    | No       | not yet integrated | - | - |
+|                 | dev        |  Python        | -              | No           | - | - | - |                       | No        | not yet integrated | - | - |
+|                 | test       |  Python        | -              | No           | - | - | - |                       | No         | not yet integrated | - | - |
+| **_database_**     | main       |  SQL       | -              | In Progress         | - | - | - |                    | No       | not yet integrated | - | - |
+|                 | dev        |  SQL      | -              | In Progress           | - | - | - |                    | No        | not yet integrated | - | - |
+|                 | test       |  SQL     | -              | In Progress           | - | - | - |                     | No         | not yet integrated | - | - |
+| **Data Engineering**     | main       | -     | -              | -      | - | - | - |                     | -         | -         | - | - |
+|                 | dev        | -     | -              | -         | - | - | - |                      | -         | -         | - | - |
+|                 | test       | -     | -              | -        | - | - | - |                      | -         | -         | - | - |
+| **Data Analytics**     | main       | Python     | -              | -        | - | - | - |                     | -         | -         | - | - |
+|                 | dev        | Python     | -              | -        | - | - | - |                     | -         | -         | - | - |
+|                 | test       | Python     | -              | -         | - | - | - |                     | -         | -         | - | - |
+| **_Communication_**     | main       | Python     | -              | -         | - | - | - |                      | -         | -         | - | - |
+|                 | dev        | Python     | -              | -       | - | - | - |                      | -         | -         | - | - |
+|                 | test       | Python     | -              | -       | - | - | - |                      | -         | -         | - | - |
