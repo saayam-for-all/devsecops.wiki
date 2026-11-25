@@ -5,18 +5,18 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **_webapp_**      | main       | ReactJS  | -              | -         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
 |                 | dev        | ReactJS  | -              | -         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
 |                 | test       | ReactJS  | -              | -         | - | - | - |                     | yes       | not yet integrated | - | Rashmi |
-| **mobileapp**   | main       | React Native | not yet completed | - | - | - | - |  | - | - | - | - |
-|                 | dev        | React Native | not yet completed | - | - | - | - |   | - | - | - | - |
-|                 | test       | React Native | not yet completed | - | - | - | - |   | - | - | - | - |
+| **mobileapp**   | main       | React Native | not yet completed | - | - | - | - | Kapil Wadhwa | - | - | - | - |
+|                 | dev        | React Native | not yet completed | - | - | - | - | Kapil Wadhwa  | - | - | - | - |
+|                 | test       | React Native | not yet completed | - | - | - | - |   Kapil Wadhwa| - | - | - | - |
 | **_volunteer_**   | main       | Java     | -              | Yes      | - | - | - |  Emmanuel Uwujare               | -         | In Progress       | - | Arjun |
 |                 | dev        | Java     | -             | Yes      | - | - | - |   Emmanuel Uwujare                | -         | In Progress       | - | Arjun |
 |                 | test       | Java     | -             | Yes      | - | - | - |   Emmanuel Uwujare                  | -         | In Progress        | - | Arjun |
 | **ai**          | main       | Python   | -              | yes         | - | - | - |    Dhara Deshpande / Mrunal Kapture               | -         | -         | - | Divya |
 |                 | dev        | Python   | -              | yes         | - | - | - |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - | Divya |
 |                 | test       | Python   | -              | yes         | - | - | - |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - | Divya |
-| **data**          | main       | Python   | -              | no          | - | - | - |                   | -         | -         | - | - |
-|                 | dev        | Python   | -              | no          | - | - | - |                    | -         | -         | - | - |
-|                 | test       | Python   | -              | no          | - | - | - |                   | -         | -         | - | - |
+| **data**          | main       | Python   | -              | no          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
+|                 | dev        | Python   | -              | no          | - | - | - | Mrunal  Kapure                   | -         | -         | - | - |
+|                 | test       | Python   | -              | no          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
 | **_request_**     | main       | Java     | -              | yes         | - | - | - |                  | -         | -         | - | - |
 |                 | dev        | Java     | -              | yes         | - | - | - |                     | -         | -         | - | - |
 |                 | test       | Java     | -              | yes         | - | - | - |                     | -         | -         | - | - |
@@ -26,12 +26,6 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **_database_**     | main       |  SQL       | -              | In Progress         | - | - | - |                    | No       | not yet integrated | - | - |
 |                 | dev        |  SQL      | -              | In Progress           | - | - | - |                    | No        | not yet integrated | - | - |
 |                 | test       |  SQL     | -              | In Progress           | - | - | - |                     | No         | not yet integrated | - | - |
-| **Data Engineering**     | main       | -     | -              | -      | - | - | - |                     | -         | -         | - | - |
-|                 | dev        | -     | -              | -         | - | - | - |                      | -         | -         | - | - |
-|                 | test       | -     | -              | -        | - | - | - |                      | -         | -         | - | - |
-| **Data Analytics**     | main       | Python     | -              | -        | - | - | - |                     | -         | -         | - | - |
-|                 | dev        | Python     | -              | -        | - | - | - |                     | -         | -         | - | - |
-|                 | test       | Python     | -              | -         | - | - | - |                     | -         | -         | - | - |
-| **_Communication_**     | main       | Python     | -              | -         | - | - | - |                      | -         | -         | - | - |
-|                 | dev        | Python     | -              | -       | - | - | - |                      | -         | -         | - | - |
-|                 | test       | Python     | -              | -       | - | - | - |                      | -         | -         | - | - |
+| **_Communication_**     | main       | Python     | -              | -         | - | - | - | Kapil Wadhwa                     | -         | -         | - | - |
+|                 | dev        | Python     | -              | -       | - | - | - | Kapil Wadhwa                     | -         | -         | - | - |
+|                 | test       | Python     | -              | -       | - | - | - | Kapil Wadhwa                     | -         | -         | - | - |
