@@ -17,6 +17,73 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
+<summary>Meeting – 12/03/2026</summary>
+
+# Date: 12/03/2026  
+# Time: 4:00 PM PST  
+# Meeting Lead: Srushti Borikar  
+# Meeting Type: Weekly PM Sync (Thursday call)  
+
+## Meeting Overview
+The DevSecOps team shared progress on CI/CD pipelines for the Data and Database repositories, the Request repository branching strategy, access provisioning, and repository organization. Yash Sharma will now join Issue #153, and a newly onboarded member picked up Task #149.
+
+## Key Updates & Action Items
+
+### **Siri**
+- **Issue #153:** Working on it with Mrunal.
+- Update: Reviewing the branching strategy for the Request repository.
+- Update: Working on the Web App repository.
+- **Issue #137:** Also working on it.
+
+### **Mrunal**
+- **Issue #153:** Working on it with Siri.
+- Update: Working on the CI/CD pipeline for the Data repository.
+- Update: Getting the security issues reviewed.
+
+### **Yash Sharma**
+- Action: Will also work on **Issue #153** with Siri and Mrunal.
+
+### **Mahesh**
+- Update: Recently onboarded.
+- **Task #149:** Picked up.
+
+### **Krishna Sharma**
+- Update: Working on AWS access provisioning.
+
+### **Dhara**
+- Update: Working with the Request repository.
+- Update: Resolving doubts on the Step Function work.
+
+### **Pooja**
+- Update: Working on Phase 1 of the CI/CD pipeline for the Database.
+- Update: Working on the regression test task for the Geospatial team.
+
+### **Revanth**
+- **Issue #32:** Working on it and almost done.
+
+### **Emmanuel**
+- Update: Reorganizing the repositories.
+
+### **Kapil**
+- Update: Actively working on the segregation of requests on GitHub.
+
+## Blockers Requiring Action
+- **Mrunal:** Security issues for the Data repository CI/CD pipeline need to be reviewed.
+
+## Next Steps
+- **Siri, Mrunal, and Yash:** Work together on Issue #153.
+- **Siri:** Continue the Request repository branching strategy review, the Web App repository work, and Issue #137.
+- **Mrunal:** Continue the Data repository CI/CD pipeline and get the security issues reviewed.
+- **Mahesh:** Continue Task #149.
+- **Krishna Sharma:** Continue AWS access provisioning.
+- **Dhara:** Continue the Request repository work and the Step Function questions.
+- **Pooja:** Continue Phase 1 of the Database CI/CD pipeline and the Geospatial regression test task.
+- **Revanth:** Finish Issue #32.
+- **Emmanuel:** Continue reorganizing the repositories.
+- **Kapil:** Continue the segregation of requests on GitHub.
+- **All Members:** Continue updating the weekly tracker with current task status, blockers, and repository ownership.
+
+</details><details>
 <summary>Meeting – 11/12/2026</summary>
 
 # Date: 11/12/2026  
