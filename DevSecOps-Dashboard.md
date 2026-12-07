@@ -2,9 +2,9 @@
 _Please do not edit/change structure before reaching out to the DevSecOps team_
 | Repository Name | Branch Name | Codebase | Issues Pending | Build Status (%) | Setup Env Status (%) | Test Status (%) | Code Coverage Status (%) | DevOps Members | QA Support | SonarQube | Additional Requirements | Team level POC |
 |-----------------|------------|----------|----------------|-------------|----------------|-------------|----------------------|---------------------|-----------|-----------|------------------------|----------------|
-| **_webapp_**      | main       | ReactJS  | -              | Yes         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
-|                 | dev        | ReactJS  | -              | Yes         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
-|                 | test       | ReactJS  | -              | Yes         | - | - | - |                     | yes       | not yet integrated | - | Rashmi |
+| **_webapp_**      | main       | ReactJS  | -              | Yes         | - | - | - |     Siri Paidipalli                 | yes       | not yet integrated | - | Rashmi |
+|                 | dev        | ReactJS  | -              | Yes         | - | - | - |        Siri Paidipalli              | yes       | not yet integrated | - | Rashmi |
+|                 | test       | ReactJS  | -              | Yes         | - | - | - |         Siri Paidipalli            | yes       | not yet integrated | - | Rashmi |
 | **mobileapp**   | main       | React Native | not yet completed | - | - | - | - | Kapil Wadhwa | - | - | - | - |
 |                 | dev        | React Native | not yet completed | - | - | - | - | Kapil Wadhwa  | - | - | - | - |
 |                 | test       | React Native | not yet completed | - | - | - | - |   Kapil Wadhwa| - | - | - | - |
