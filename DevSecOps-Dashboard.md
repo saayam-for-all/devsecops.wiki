@@ -11,9 +11,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **_volunteer_**   | main       | Java     | -              | Yes      | - | - | - |  Emmanuel Uwujare               | -         | In Progress       | - | Arjun |
 |                 | dev        | Java     | -             | Yes      | - | - | - |   Emmanuel Uwujare                | -         | In Progress       | - | Arjun |
 |                 | test       | Java     | -             | Yes      | - | - | - |   Emmanuel Uwujare                  | -         | In Progress        | - | Arjun |
-| **ai**          | main       | Python   | -              | -         | - | - | - |    Dhara Deshpande / Mrunal Kapture               | -         | -         | - | Divya |
-|                 | dev        | Python   | -              | yes         | - | - | 96% |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - | Divya |
-|                 | test       | Python   | -              | yes         | - | - | 96% |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - | Divya |
+| **ai**          | main       | Python   | -              | -         | - | - | - |    Dhara Deshpande / Mrunal Kapture               | -         | -         | - |  |
+|                 | dev        | Python   | -              | yes         | - | - | 96% |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - |  |
+|                 | test       | Python   | -              | yes         | - | - | 96% |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - |  |
 | **data**          | main       | Python   | -              | yes          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
 |                 | dev        | Python   | -              | yes          | - | - | - | Mrunal  Kapure                   | -         | -         | - | - |
 |                 | test       | Python   | -              | yes          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
