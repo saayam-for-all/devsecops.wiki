@@ -17,9 +17,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **data**          | main       | Python   | -              | yes          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
 |                 | dev        | Python   | -              | yes          | - | - | - | Mrunal  Kapure                   | -         | -         | - | - |
 |                 | test       | Python   | -              | yes          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
-| **_request_**     | main       | Java     | -              | yes         | - | - | - |                  | -         | -         | - | - |
-|                 | dev        | Java     | -              | yes         | - | - | - |                     | -         | -         | - | - |
-|                 | test       | Java     | -              | yes         | - | - | - |                     | -         | -         | - | - |
+| **_request_**     | main       | Java     | -              | yes         | - | - | - |    Siri Paidipalli / Samreen Unnissa             | -         | -         | - | - |
+|                 | dev        | Java     | -              | yes         | - | - | - |    Siri Paidipalli / Samreen Unnissa                | -         | -         | - | - |
+|                 | test       | Java     | -              | yes         | - | - | - |    Siri Paidipalli / Samreen Unnissa                | -         | -         | - | - |
 | **spatial**     | main       |  Python        | -              | No         | - | - | - |                    | No       | not yet integrated | - | - |
 |                 | dev        |  Python        | -              | No           | - | - | - |                       | No        | not yet integrated | - | - |
 |                 | test       |  Python        | -              | No           | - | - | - |                       | No         | not yet integrated | - | - |
