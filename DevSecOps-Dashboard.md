@@ -2,9 +2,9 @@
 _Please do not edit/change structure before reaching out to the DevSecOps team_
 | Repository Name | Branch Name | Codebase | Issues Pending | Build Status (%) | Setup Env Status (%) | Test Status (%) | Code Coverage Status (%) | DevOps Members | QA Support | SonarQube | Additional Requirements | Team level POC |
 |-----------------|------------|----------|----------------|-------------|----------------|-------------|----------------------|---------------------|-----------|-----------|------------------------|----------------|
-| **_webapp_**      | main       | ReactJS  | -              | -         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
-|                 | dev        | ReactJS  | -              | -         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
-|                 | test       | ReactJS  | -              | -         | - | - | - |                     | yes       | not yet integrated | - | Rashmi |
+| **_webapp_**      | main       | ReactJS  | -              | Yes         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
+|                 | dev        | ReactJS  | -              | Yes         | - | - | - |                      | yes       | not yet integrated | - | Rashmi |
+|                 | test       | ReactJS  | -              | Yes         | - | - | - |                     | yes       | not yet integrated | - | Rashmi |
 | **mobileapp**   | main       | React Native | not yet completed | - | - | - | - | Kapil Wadhwa | - | - | - | - |
 |                 | dev        | React Native | not yet completed | - | - | - | - | Kapil Wadhwa  | - | - | - | - |
 |                 | test       | React Native | not yet completed | - | - | - | - |   Kapil Wadhwa| - | - | - | - |
@@ -14,9 +14,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **ai**          | main       | Python   | -              | yes         | - | - | - |    Dhara Deshpande / Mrunal Kapture               | -         | -         | - | Divya |
 |                 | dev        | Python   | -              | yes         | - | - | - |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - | Divya |
 |                 | test       | Python   | -              | yes         | - | - | - |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - | Divya |
-| **data**          | main       | Python   | -              | no          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
-|                 | dev        | Python   | -              | no          | - | - | - | Mrunal  Kapure                   | -         | -         | - | - |
-|                 | test       | Python   | -              | no          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
+| **data**          | main       | Python   | -              | yes          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
+|                 | dev        | Python   | -              | yes          | - | - | - | Mrunal  Kapure                   | -         | -         | - | - |
+|                 | test       | Python   | -              | yes          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
 | **_request_**     | main       | Java     | -              | yes         | - | - | - |                  | -         | -         | - | - |
 |                 | dev        | Java     | -              | yes         | - | - | - |                     | -         | -         | - | - |
 |                 | test       | Java     | -              | yes         | - | - | - |                     | -         | -         | - | - |
