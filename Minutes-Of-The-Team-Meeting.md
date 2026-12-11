@@ -17,6 +17,67 @@ Meeting summaries will be regularly documented and added to the Wiki section of 
 
  Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
+<summary>Meeting – 12/10/2026</summary>
+
+# Date: 12/10/2026  
+# Time: 4:00 PM to 4:30 PM PST  
+# Meeting Lead: Srushti Borikar  
+# Meeting Type: Weekly PM Sync (Thursday call)  
+
+## Meeting Overview
+The DevSecOps team shared progress on CI/CD pipelines, the Request repository branching strategy, and access provisioning. Issue #137 is complete, pending reviews and access needs were raised, and a new member started onboarding.
+
+## Key Updates & Action Items
+
+### **Siri**
+- **Issue #137:** Completed.
+- Update: Raised a second PR, which needs to be reviewed.
+- **Issue #150:** Working on the Web App CI/CD pipeline.
+- Update: Received feedback from Rashmi and is working on it.
+
+### **Pooja**
+- Update: Working on the CI/CD pipeline for the Database.
+- Update: Continuing work with the Geospatial team.
+
+### **Yash Sharma**
+- **Issue #153:** Working on it.
+- Update: Drafted a branching strategy for the Request repository.
+- Blocker: Waiting on the Request team to review the branching strategy.
+
+### **Krishna Sharma**
+- Update: Working on access provisioning.
+- Update: Set up meetings with team leads from different teams to create new permission sets.
+
+### **Kapil**
+- Update: Working on access provisioning for GitHub.
+
+### **Pranav**
+- Update: Recently onboarded.
+- Action: Fill out the GitHub access form and get started.
+
+### **Mahesh**
+- **Issue #149:** Working on it and pushed the CI/CD changes.
+- Blocker: Needs collaborator access to the Spatial repository to open a PR against a test branch.
+
+### **Bhavik**
+- **Issue #149:** Working on it with Mahesh.
+
+## Blockers Requiring Action
+- **Yash – Issue #153:** Branching strategy needs review from the Request team.
+- **Mahesh – Issue #149:** Collaborator access to the Spatial repository is needed to open a PR against a test branch.
+- **Siri – Issue #137:** Second PR needs to be reviewed.
+
+## Next Steps
+- **Siri:** Get the Issue #137 PR reviewed, and continue Issue #150 using Rashmi's feedback.
+- **Pooja:** Continue the Database CI/CD pipeline and the Geospatial work.
+- **Yash:** Get the branching strategy reviewed by the Request team, and continue Issue #153.
+- **Krishna Sharma:** Continue access provisioning and the permission set meetings with team leads.
+- **Kapil:** Continue GitHub access provisioning.
+- **Pranav:** Fill out the GitHub access form and get started.
+- **Mahesh and Bhavik:** Continue Issue #149, and open the PR once collaborator access is granted.
+- **All Members:** Continue updating the weekly tracker with current task status, blockers, and repository ownership.
+
+</details><details>
 <summary>Meeting – 12/03/2026</summary>
 
 # Date: 12/03/2026  
