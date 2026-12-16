@@ -14,9 +14,9 @@ _Please do not edit/change structure before reaching out to the DevSecOps team_
 | **ai**          | main       | Python   | -              | -         | - | - | - |    Dhara Deshpande / Mrunal Kapture               | -         | -         | - |  |
 |                 | dev        | Python   | -              | yes         | - | - | 96% |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - |  |
 |                 | test       | Python   | -              | yes         | - | - | 96% |   Dhara Deshpande / Mrunal Kapture                   | -         | -         | - |  |
-| **data**          | main       | Python   | -              | yes          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
-|                 | dev        | Python   | -              | yes          | - | - | - | Mrunal  Kapure                   | -         | -         | - | - |
-|                 | test       | Python   | -              | yes          | - | - | - | Mrunal  Kapure                  | -         | -         | - | - |
+| **data**          | main       | Python   | -              | 0          | 0 | 0 | 0 | Mrunal  Kapure                  | -         | -         | - | - |
+|                 | dev        | Python   | -              | 100          | 100 | 100 | 100 | Mrunal  Kapure                   | -         | -         | - | - |
+|                 | test       | Python   | -              | 0          | 0 | 0 | 0 | Mrunal  Kapure                  | -         | -         | - | - |
 | **_request_**     | main       | Java     | -              | yes         | - | - | - |    Siri Paidipalli / Samreen Unnissa             | -         | -         | - | - |
 |                 | dev        | Java     | -              | yes         | - | - | - |    Siri Paidipalli / Samreen Unnissa                | -         | -         | - | - |
 |                 | test       | Java     | -              | yes         | - | - | - |    Siri Paidipalli / Samreen Unnissa                | -         | -         | - | - |
