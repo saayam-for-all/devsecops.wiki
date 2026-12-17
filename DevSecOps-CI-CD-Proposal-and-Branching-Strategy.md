@@ -1,5 +1,5 @@
 ![alt](url)### Following is the proposed flow for our CI/CD using Github Actions.
-![CICD](https://github.com/user-attachments/assets/1f7a04fb-cc49-4e97-90e3-8e557b3ad6af)
+![CICD]<img width="1023" height="600" alt="cicd" src="https://github.com/user-attachments/assets/1efe28a1-8b98-4666-a1f9-95038ccb738a" />
 
 
 
